@@ -1,11 +1,11 @@
 {
   "source": "google-trends-id",
-  "lastUpdated": "2026-11-29T14:34:50.871Z",
+  "lastUpdated": "2026-11-29T15:08:48.978Z",
   "items": [
     {
       "title": "everton vs liverpool",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
+      "pubDate": "2026-11-29T15:08:48.978Z",
       "approxTraffic": "100K+",
       "started": "16 hours ago",
       "source": "browser-scrape"
@@ -13,31 +13,39 @@
     {
       "title": "klasemen persita vs persib bandung",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
+      "pubDate": "2026-11-29T15:08:48.978Z",
       "approxTraffic": "500K+",
-      "started": "5 hours ago",
+      "started": "6 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "klasemen real madrid vs alavés",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
+      "pubDate": "2026-11-29T15:08:48.978Z",
       "approxTraffic": "200K+",
-      "started": "17 hours ago",
+      "started": "18 hours ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "deportivo vs barcelona",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-11-29T15:08:48.978Z",
+      "approxTraffic": "50K+",
+      "started": "3 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "arema fc vs persebaya",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
+      "pubDate": "2026-11-29T15:08:48.978Z",
       "approxTraffic": "100K+",
-      "started": "8 hours ago",
+      "started": "9 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "borneo fc vs persik",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
+      "pubDate": "2026-11-29T15:08:48.978Z",
       "approxTraffic": "50K+",
       "started": "3 hours ago",
       "source": "browser-scrape"
@@ -45,23 +53,15 @@
     {
       "title": "klasemen manchester united f.c. vs brentford",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
+      "pubDate": "2026-11-29T15:08:48.978Z",
       "approxTraffic": "200K+",
       "started": "23 hours ago",
       "source": "browser-scrape"
     },
     {
-      "title": "feyenoord vs ajax",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
-      "approxTraffic": "10K+",
-      "started": "1 hour ago",
-      "source": "browser-scrape"
-    },
-    {
       "title": "sassuolo vs napoli",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
+      "pubDate": "2026-11-29T15:08:48.978Z",
       "approxTraffic": "10K+",
       "started": "1 hour ago",
       "source": "browser-scrape"
@@ -69,56 +69,56 @@
     {
       "title": "sunderland vs tottenham",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
-      "approxTraffic": "10K+",
+      "pubDate": "2026-11-29T15:08:48.978Z",
+      "approxTraffic": "20K+",
       "started": "4 hours ago",
       "source": "browser-scrape"
     },
     {
-      "title": "inter vs genoa",
+      "title": "feyenoord vs ajax",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
-      "approxTraffic": "20K+",
-      "started": "23 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "fortuna sittard vs heerenveen",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
-      "approxTraffic": "5K+",
-      "started": "1 hour ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "real madrid vs alavés",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
-      "approxTraffic": "50K+",
-      "started": "23 hours ago",
+      "pubDate": "2026-11-29T15:08:48.978Z",
+      "approxTraffic": "10K+",
+      "started": "2 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "brighton vs newcastle",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
+      "pubDate": "2026-11-29T15:08:48.978Z",
+      "approxTraffic": "10K+",
+      "started": "9 hours ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "fortuna sittard vs heerenveen",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-11-29T15:08:48.978Z",
+      "approxTraffic": "10K+",
+      "started": "2 hours ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "real madrid vs alavés",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-11-29T15:08:48.978Z",
+      "approxTraffic": "50K+",
+      "started": "23 hours ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "inter vs genoa",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-11-29T15:08:48.978Z",
+      "approxTraffic": "20K+",
+      "started": "23 hours ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "crystal palace vs hull city",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-11-29T15:08:48.978Z",
       "approxTraffic": "5K+",
-      "started": "8 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "liverpool vs everton",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
-      "approxTraffic": "10K+",
-      "started": "4 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "udinese vs fiorentina",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-11-29T14:34:50.871Z",
-      "approxTraffic": "10K+",
       "started": "4 hours ago",
       "source": "browser-scrape"
     }
