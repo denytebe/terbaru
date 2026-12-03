@@ -1,43 +1,27 @@
 {
   "source": "google-trends-id",
-  "lastUpdated": "2026-12-03T21:11:56.080Z",
+  "lastUpdated": "2026-12-03T21:38:27.463Z",
   "items": [
     {
       "title": "juventus vs sassuolo",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
-      "approxTraffic": "10K+",
+      "pubDate": "2026-12-03T21:38:27.463Z",
+      "approxTraffic": "20K+",
       "started": "12 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "klasemen newcastle vs manchester united f.c.",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
-      "approxTraffic": "50K+",
-      "started": "23 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "tottenham vs fulham",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
+      "pubDate": "2026-12-03T21:38:27.463Z",
       "approxTraffic": "10K+",
-      "started": "14 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "klasemen brentford vs arsenal",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
-      "approxTraffic": "20K+",
-      "started": "23 hours ago",
+      "started": "15 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "ajax vs den bosch",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
+      "pubDate": "2026-12-03T21:38:27.463Z",
       "approxTraffic": "5K+",
       "started": "2 hours ago",
       "source": "browser-scrape"
@@ -45,15 +29,23 @@
     {
       "title": "airlangga hartarto",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
+      "pubDate": "2026-12-03T21:38:27.463Z",
       "approxTraffic": "10K+",
       "started": "15 hours ago",
       "source": "browser-scrape"
     },
     {
+      "title": "klasemen brentford vs arsenal",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-12-03T21:38:27.463Z",
+      "approxTraffic": "20K+",
+      "started": "23 hours ago",
+      "source": "browser-scrape"
+    },
+    {
       "title": "atlético paso vs sevilla",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
+      "pubDate": "2026-12-03T21:38:27.463Z",
       "approxTraffic": "5K+",
       "started": "3 hours ago",
       "source": "browser-scrape"
@@ -61,7 +53,7 @@
     {
       "title": "darurat",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
+      "pubDate": "2026-12-03T21:38:27.463Z",
       "approxTraffic": "5K+",
       "started": "9 hours ago",
       "source": "browser-scrape"
@@ -69,57 +61,65 @@
     {
       "title": "sjafrie sjamsoeddin",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
+      "pubDate": "2026-12-03T21:38:27.463Z",
       "approxTraffic": "2K+",
       "started": "11 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "banjir di provinsi riau bagian tengah",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
-      "approxTraffic": "5K+",
-      "started": "15 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "jokowi",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
-      "approxTraffic": "5K+",
-      "started": "10 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "juventus",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
-      "approxTraffic": "2K+",
-      "started": "1 hour ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "btc usd",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
-      "approxTraffic": "5K+",
-      "started": "11 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "film pengabdi setan 3",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
-      "approxTraffic": "1K+",
-      "started": "5 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "btc",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-03T21:11:56.080Z",
-      "approxTraffic": "2K+",
+      "pubDate": "2026-12-03T21:38:27.463Z",
+      "approxTraffic": "5K+",
       "started": "11 hours ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "jokowi",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-12-03T21:38:27.463Z",
+      "approxTraffic": "5K+",
+      "started": "10 hours ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "banjir di provinsi riau bagian tengah",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-12-03T21:38:27.463Z",
+      "approxTraffic": "5K+",
+      "started": "15 hours ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "jaén vs valencia",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-12-03T21:38:27.463Z",
+      "approxTraffic": "1K+",
+      "started": "1 hour ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "spurs vs fulham",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-12-03T21:38:27.463Z",
+      "approxTraffic": "500+",
+      "started": "1 hour ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "juventus",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-12-03T21:38:27.463Z",
+      "approxTraffic": "2K+",
+      "started": "1 hour ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "valencia",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-12-03T21:38:27.463Z",
+      "approxTraffic": "1K+",
+      "started": "5 hours ago",
       "source": "browser-scrape"
     }
   ]
