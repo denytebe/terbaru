@@ -1,13 +1,13 @@
 {
   "source": "google-news-id-browser",
-  "lastUpdated": "2026-12-26T14:08:09.300Z",
+  "lastUpdated": "2026-12-26T14:34:48.282Z",
   "scrapeOk": true,
   "errorMessage": "",
   "items": [
     {
       "title": "Polda Metro: Tes Urine Enji Positif Amphetamine dan Methamphetamine",
       "link": "https://news.google.com/read/CBMimgFBVV95cUxQNTIwUmhON2gxdHJVeUg1OGxua0otUmdmX1BYbEpqdmwxVjdDNUNPTlgtbTdFSmQ3NWdWY0szSVVFdWxyTDNkdV9hNDAwUGtIMHZlZlBfclZpYy1JdE5tWnJNUnFuY3V6RDVxQWdWTTlYazJJUnV1SzYwT2ZLcWx1cTdkajNqNXgxbW5ISFJDbndjVWQxLTU4MHZ30gGfAUFVX3lxTE9kR2xRYlU1MEEzQ2dHS2VmeU00d0djcURpa2tDZTJFY2dyY2hjTEd1ODZEZzJoOGxLSHhRNFAxS3c3UlFLaGN3c1lIcTdLSENXYkg5NzhYbTBoalFfU1dmM2h3aTNOUVRqYnJDakMxc05yamRJUmRoS2RaMTVnZm5CQWRybUxjSGl2b0Fhc0JzRVR0cHFTckZYeFduWkowcw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T06:08:09.300Z",
+      "pubDate": "2026-12-26T06:34:48.282Z",
       "pubDateText": "8 jam lalu",
       "category": "indonesia",
       "source": "browser-scrape"
@@ -15,7 +15,7 @@
     {
       "title": "BTS Community Post",
       "link": "https://news.google.com/read/CBMiVEFVX3lxTE9pU3NiZjVMdGZ3MjU0dzN1ZmN3UFphR1RfX1BoZExfcm5GY0p5NzRuRGx3aFZhdjlxM0p5OGctVklUNEU1ZEZGZ0I2ckNjTU9CaEE4TA?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T05:08:09.300Z",
+      "pubDate": "2026-12-26T05:34:48.282Z",
       "pubDateText": "9 jam lalu",
       "category": "indonesia",
       "source": "browser-scrape"
@@ -23,7 +23,7 @@
     {
       "title": "Longsor Seret 25 Kendaraan di Kawasan Wisata Mandeh Pesisir Selatan, Polisi Tutup Akses Jalan",
       "link": "https://news.google.com/read/CBMi0wFBVV95cUxPZ3JteGpiaUJHRmFtTVBwakhKemlGZHpDMlBWTDdnVE1tMENIM1ZaNno3WVJva3A3TXE2MFhMenFuUWNGTEZGZngxR2pzOENKTW1PVzgyTmRjNE1Dc083enZKc1d4TlNKNzdPSVNyNFRVSUstamVyckJNN1VWWFhtUnF6dVEtMnVQTE0xMFNlRE9wdndIa05lVkxUZFRkdHBQcmpBY05JdzlJU3hhcGFaVGxDaGY5RXVoLUZGYV9CdnJ5MU13NW5JZGMzZGxwZmIwNHBz?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T03:08:09.300Z",
+      "pubDate": "2026-12-26T03:34:48.282Z",
       "pubDateText": "11 jam lalu",
       "category": "indonesia",
       "source": "browser-scrape"
@@ -31,7 +31,7 @@
     {
       "title": "Refleksi 22 Tahun Tsunami Aceh, dr. Wein Dana Dorong Pembangunan Berbasis Mitigasi Bencana",
       "link": "https://news.google.com/read/CBMisgFBVV95cUxObXhxUUhpcWhlV0RhdWFuaVdTRE8zZnNqT3o1ZGNjZkJMRFRoMkc1dVRtNTBDS3M5Q2JSZmRsd1hhRUJDYUVoRGhoVTZ1WUxMRndIZUVrVkNHd1gwczFoYjhqZ3NqV04zSmYxZlY5c1NyNTdpcHNjYmRTVW9TejRYS3RRc09lRVNOUFZIX2llZ0lDZjlFN1dKT3g2TW1GYXU2UEI5N0R5cUJ3b3Q5RVBZdHZn?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T03:08:09.300Z",
+      "pubDate": "2026-12-26T03:34:48.282Z",
       "pubDateText": "11 jam lalu",
       "category": "indonesia",
       "source": "browser-scrape"
@@ -39,31 +39,39 @@
     {
       "title": "Tarif Integrasi Transjakarta Rp 5.000 Mulai 2 Januari 2027, Berlaku 3 Jam",
       "link": "https://news.google.com/read/CBMisgFBVV95cUxQOUhyQ3dQcXU4R0JPOXdqNDY3VFJWd3BkVzBObEpVcXBLSFNnZG1BZWg4RG5yX2lualZBUkJWRzFwQkZ0OHdRUzFsXzJpVktXV2xlZ1dpaVc2Vm1HbDY5S1Z0SmxGYnE2dkVaNEZYNFZUSjdNM2s1c2JITGIwVXgyeTBvdzlCaTgxbjd1QnJhRWJTWDg0V01lRmg4dGtBendfYjVNT055T0FMSHgxMnhXRzZ30gG3AUFVX3lxTE1FV09NVmlWX180WTNkTDd6X3NkT29yZUZVZ2ttWm56TXY0Vkxia0hWTi1ZekpQZ3NISnJYRFhGX2tYREdUYkNnTjlPX1U5VVZGTlpaampVYXFlaWRkMVFSQ3ptUnp4R3ZpOEhiTWZKRElQQlBqLTNhbVc1NnhFdXRZemZta0NlVWlOWlpsX0xESGJISDQxaEtvdFZUbDRUSTQzZTJ0VjFiaHVVbUtJUjBZeVIydmtCSQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T06:08:09.300Z",
+      "pubDate": "2026-12-26T06:34:48.282Z",
       "pubDateText": "8 jam lalu",
-      "category": "indonesia",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Hiburan di Tengah Banjir, Warga Bungurasih Sidoarjo Tebar Lele di Jalan dan Mancing Bareng",
-      "link": "https://news.google.com/read/CBMixwFBVV95cUxQMk1lWWJwV04wekYxREg0VXpSakZzM1Y1NENTYXF0QzVydTRodW5CbTRTekd6c3E3VlpJdjZWNnl0TVBiSlgwRmlBa3hVc1ZTQlNXZGZVU29BOEZfcW5kTkxJSGZ4WFdVQnZtOHRKTVJNSS00TmtRSHRmLXBzRENkc3c5YkxCR0lxcTgzNmVrZTZMN2pDbG5qZ2RiRi16NnZTbEZuUEJ5aHZjQVNObDhYQ3lFYzE4N01EbEJkTFpkNFd1eHR0UHJZ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
-      "pubDateText": "",
       "category": "indonesia",
       "source": "browser-scrape"
     },
     {
       "title": "Prabowo Terima 20 Akademisi ITB hingga UI di Hambalang, Diskusi Isu Ekonomi",
       "link": "https://news.google.com/read/CBMitAFBVV95cUxQdDZFdmlCeUV2Zk9DZEFaMWtwLUxQb0JSeWlRcFdXUm0tWmxWSFdtTGh2c3lCUWU3ZXNfV05sckMtQmVQYlRldWlGUTluVWIxWWQ1X2lWMGhBN3JudlktMm5FTGNNRENCSkIwXzl4OTF4TnRYczZwWlF1ZjNMNElvaEpXTmtfMlpHeTdPVWpnbi1oMTZLT3VUMjZzbnlsbkJvVE5mRkNmY05maUkyTGw3alV5S0TSAboBQVVfeXFMTXJoOWxmeVp4ZE5Od0lZMkRJOThJN3haTkNJcEx4X20ybFh4U3pnT1NYN2NhdVg0dTBIazJ6eWlDTGZ4VzkyTnBEWlVHdU5LLWRkZjBtVGhERTdHWjdJWmVKZUg4MndtSG0xbzIxXzNXYXFlZGJfR2Jya2gyVmZOWno0TURFcjBFQWYtYV8zXzZWR1BHOWEzT2dvQkNhRGU1WUpINFhJQ0VwcllZMXkzd2JKaFp0dHBjdXJn?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T13:24:09.300Z",
-      "pubDateText": "44 menit lalu",
+      "pubDate": "2026-12-26T13:34:48.282Z",
+      "pubDateText": "1 jam lalu",
+      "category": "indonesia",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "Hiburan di Tengah Banjir, Warga Bungurasih Sidoarjo Tebar Lele di Jalan dan Mancing Bareng",
+      "link": "https://news.google.com/read/CBMixwFBVV95cUxQMk1lWWJwV04wekYxREg0VXpSakZzM1Y1NENTYXF0QzVydTRodW5CbTRTekd6c3E3VlpJdjZWNnl0TVBiSlgwRmlBa3hVc1ZTQlNXZGZVU29BOEZfcW5kTkxJSGZ4WFdVQnZtOHRKTVJNSS00TmtRSHRmLXBzRENkc3c5YkxCR0lxcTgzNmVrZTZMN2pDbG5qZ2RiRi16NnZTbEZuUEJ5aHZjQVNObDhYQ3lFYzE4N01EbEJkTFpkNFd1eHR0UHJZ?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T14:34:48.282Z",
+      "pubDateText": "",
       "category": "indonesia",
       "source": "browser-scrape"
     },
     {
       "title": "Natal, Prabowo, dan Menteri Agama",
       "link": "https://news.google.com/read/CBMimAFBVV95cUxPNzFsRDdyeW1JZmxTcVBRRDVlaDRYd01hZVo3S1NJRzZwY3Uzc0NzQURWbTlTT0VPVlhqOVY0R3JNVW1XZ1NkSXAtQUt6a1RBR1BfUHc3dGRjYmFGZkRHVTk2b2hZNEowUG96NUJ4R3MzUFV3Q1BPOWwyblJwYUNLN3NVZWxDMDNkRkZMVUZDTzVmVGJ2OVB0WQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
+      "pubDateText": "",
+      "category": "indonesia",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "1,22 Juta Kendaraan Tinggalkan Jakarta, Paling Banyak ke Sini",
+      "link": "https://news.google.com/read/CBMirwFBVV95cUxQSWtJMC00elBsZ2Itd1RiTjByOUJob21NVDAzN3RaTGN6UV9iV19NSWMyaXBTZkhleVlTOVl3NDkwMENaSzEtR0lFQ3RBSU5Sb1pfb0R4X25JSC1GNGp1VWY0Z3ZQaVZvNVFhUlFjZGZzUlZMM0pTSkN6eFVKc2RTZl9MTjdQMXdoNzhNVURXVzRlQnR6WlpqaUE5VHBoWEl5d05lQW1qeW5GUklSVlFB0gG0AUFVX3lxTFBDYlZ1ZkFSWkJFUE1yd2w4em1feFJfRGN1LVkyQ0tCeUxuX0FqUloyc2dkeG14cC1ZbnZrdXNNeUZNRTVWdlUwMVVZUDBSWGNnaW0xUmdibnpRMVZUeEg0RFZ2WXFJMGpYSklvY3E5WkpVRy1DMXFyMThXSEJtRGF4NUhya3JKVmEyLWpSQ24wTUJFVFNLb2hjN0pBX0tPclJrSjdhc2g4SGFPT0FuaFFBeWlSbw?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "indonesia",
       "source": "browser-scrape"
@@ -71,55 +79,47 @@
     {
       "title": "Pesan Kapolri Saat Malam Natal: Bahu-membahu Jaga Kedaulatan Negara",
       "link": "https://news.google.com/read/CBMiuwFBVV95cUxOUTIyNS02UlN6dlBiQjhSNjlpUVBUREJjdGh2Q2M1VzFOWTlFMVJLNW5pY29OdVRmSHdCUU9KMy1TZGRBN3lPbjk0UWltX205NHVDejRVMTdidzFiTXpWWlkzcGs3UlMtSlpOalI3dWkwSGNCTC10YXdCcnY3RDRNNTlIc2szdE1sMVhrcE11a0wtekQtbWN5YlNDeXZPWWxlMEZmRUxjY3JFR0VycGtxak9NSXFMUkp2LV9Z?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
+      "pubDate": "2026-12-24T14:34:48.282Z",
       "pubDateText": "2 hari lalu",
       "category": "indonesia",
       "source": "browser-scrape"
     },
     {
-      "title": "1,22 Juta Kendaraan Tinggalkan Jakarta, Paling Banyak ke Sini",
-      "link": "https://news.google.com/read/CBMirwFBVV95cUxQSWtJMC00elBsZ2Itd1RiTjByOUJob21NVDAzN3RaTGN6UV9iV19NSWMyaXBTZkhleVlTOVl3NDkwMENaSzEtR0lFQ3RBSU5Sb1pfb0R4X25JSC1GNGp1VWY0Z3ZQaVZvNVFhUlFjZGZzUlZMM0pTSkN6eFVKc2RTZl9MTjdQMXdoNzhNVURXVzRlQnR6WlpqaUE5VHBoWEl5d05lQW1qeW5GUklSVlFB0gG0AUFVX3lxTFBDYlZ1ZkFSWkJFUE1yd2w4em1feFJfRGN1LVkyQ0tCeUxuX0FqUloyc2dkeG14cC1ZbnZrdXNNeUZNRTVWdlUwMVVZUDBSWGNnaW0xUmdibnpRMVZUeEg0RFZ2WXFJMGpYSklvY3E5WkpVRy1DMXFyMThXSEJtRGF4NUhya3JKVmEyLWpSQ24wTUJFVFNLb2hjN0pBX0tPclJrSjdhc2g4SGFPT0FuaFFBeWlSbw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "title": "Kapal Perang AS Dekati Kuba, China Peringatkan Washington",
+      "link": "https://news.google.com/read/CBMixAFBVV95cUxNNHc0YVJWS01BOFEtaWZLTjRTaDhYek5temJYTzkwUTNyajJ2anVKREVFTzhfUU51Zlhod2xLSzlsa0FXNXdiQ1Bvc3h3X1U0U1JkUVEtYkg3VzNuYmZMNWZHdE9QbWNFN01wZDNXYWtzaHVwRTk2VldTQjVuMUl3M0YzcVZlT1lDWEd3ZlJfR1BBbTd1eFlaRmZ6RWJEYlpTczZLRFRYVklsZHp5OFlvS1JUbm9xbl9JMHI3eXR2YlRxMlZ0?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T11:34:48.282Z",
+      "pubDateText": "3 jam lalu",
+      "category": "dunia",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "Gencatan Senjata Natal Berakhir, Rusia Serang Ukraina Lagi",
+      "link": "https://news.google.com/read/CBMipwFBVV95cUxQTkJFS2o0RjJYU1p6TUJxSEJkcm9IdXBoQllTZnR0dUMzM1Q5VElEOF9FQVdUYURYc095VWxBZ1JhdGxYQWtzMnFoX3dxOFA2MmV6S0R2OUJDRnV3YWo4OUlfeFhqTjdoMkJLZldRa3NBTm9Ldjk0UHZLVHFCRTlDSEFzM3ctRFEzbGxDSmp3X0tqVVh3cXo2S0lWZTI5T1NvQ3lCR1F0TdIBrAFBVV95cUxQaUFOdnNEQXpzVF84eng5aGQwaUNUdk82VGtQOHgwQkNqNkprNlptNEJVSWxnNGlfX1lnYWtjU1ZSOXBueS1xWEZNM1ctQnhlZVhSdDdlWFFwaWZDUVF0X0lpNGFIUzVFMmVtVjlvQlRlSTJjTTllY2djbmh3Z0JkYTd4enRWVGRYbEc5bHNhSVUySE1LRkxLTFdBSjQzMld1Qk12aVRHUWJSM0JS?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
-      "category": "indonesia",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Ketegangan Kuba Vs AS Meningkat, Trump Siapkan Sejumlah Opsi",
-      "link": "https://news.google.com/read/CBMijAFBVV95cUxQb2MySFhhM2k2OTNsV19pdHdFRVlQTW1RTzJzWHZsWTdsRnNveFpKVDllN01FbTQzb085dlhCQTY0U1dsYkpKektWaG5ManU0b3dJZ2F5UUVtcEoyTjV3NHpLUjNweUpkWWdOdldEenA5c0JyTnBpZ21KbUQ3ZWVtZUZiVXZJWmdzZng4Rg?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
-      "pubDateText": "2 hari lalu",
       "category": "dunia",
       "source": "browser-scrape"
     },
     {
       "title": "Paus Leo Serukan Peringatan Soal AI Lewat Pesan Natal",
       "link": "https://news.google.com/read/CBMinAFBVV95cUxQNWZNcFVxZS00QlppSl9OaHFJb0JYZTBHUVp5RGd1WXlrODNOcTRmOHZBQ3QwTlhzV2RhU0FBMl82RjJzWTV1bTNncDQwcUliOTJDSDV4bXZ1UlQ5MUE3SGpFdU9tbThiWGI1SF9kUmw4dzZHZTFaenZfa0xScnd0WDJLMXFfajQ3d0ZTeHlKX0lTeG1QeG40blE5WHrSAaIBQVVfeXFMTWhyREt3VDYyZ1ZzcENxZmJZaG01T2cxV2pvN3RzVW81T0lsWnMtWndpLU9OaThnLVlWcVhYdWVvYWNqUkZHYXVIb2xHRUhIdGRvY0QzbzZlNktWV09JV2p2aldkaFFXOV9PdW5WMmlHdzRNQkU3Vm5RN3p1YldWdWpmX2xwWVZzNGh3emhjOWFKVTVpZndESjVRXzVITVBCVkNB?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
-      "category": "dunia",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Serangan Bom Jelang Perayaan Natal, 20 Orang Tewas Seketika",
-      "link": "https://news.google.com/read/CBMiuAFBVV95cUxQLXQ2aVYxMXQ1aFFVVUdveG9RQThBdW5Ba0xabmpzZUk5TGppc0NIWWo5M2dwSkkxTWMybkppNXB1c0NhbnJhNUd0RXJfX3VFd0NzcTBVVjViZmVQeWZ5WUx6WUNON1hxM2dEMXgwc2tpblJhbzhyNDRpQko1d2pSeXhOWVU5Z2RGS2VyMXpheXQ3WU9zQmZXV2ZMWFlvYjNHSzVrWnluZE0zdlBDTmJ0b3Jkdk1kV1I20gG-AUFVX3lxTE9iTjgxdHMzektXV3RRVHk5cDRMeG05NENHcDBqekpKSmE5elJDTHdUcXBLUTFVNmxuTi1mNklGVjNKaExCcHFMQ0xaM1lzVTlqeUh0NEFtM2RSNWhsZ3hXREgwTlFMdWxtMFpSU2FOUUZtMWVmVDQ5S0ktM0pTZDhOTmJjU2tFSEZUX25fclFndzdSbTNuZmNTd0VBNTVfTV9oY0VTYkw1ekpkajJfYU1iSFR6dW1ZVlZUMjJYQmc?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
-      "pubDateText": "2 hari lalu",
       "category": "dunia",
       "source": "browser-scrape"
     },
     {
       "title": "Gua yang diyakini sebagai tempat kelahiran Yesus dipugar setelah 600 tahun",
       "link": "https://news.google.com/read/CBMiYkFVX3lxTE5HMUtEaUViWUYyYjNNS3Y0d2ZTa04yZzlGbmo4UGQ2c2c4NVViQ1dxNmtVUkZ0ejZyV0hBZlVZVnM0eXl1aHNGTS1YUi1oRzlEWVhmUGc3VEdSOFNZVFBkMTdB0gFnQVVfeXFMTWVRcjN3WFVUNm82azBoSWVNckFKX1dKWmx6eEVEcVJVQ3hERDFJQkNadUtRZjRIOHBaQ1ZiMkFNbnZaQmloNGowckJub25wWmNGcEJLZURSNkhwRWtvN1JIRnEwZy1ZQQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
+      "pubDate": "2026-12-24T14:34:48.282Z",
       "pubDateText": "2 hari lalu",
       "category": "dunia",
       "source": "browser-scrape"
     },
     {
-      "title": "Politik Malaysia Kian Memanas, UMNO Deklarasi Jadi Oposisi",
-      "link": "https://news.google.com/read/CBMixgFBVV95cUxQTDZXVGhmcmxjSEFFUHl0V0ZkWjZIVnFwVXluTEQ1ak5QektMYlpNVjRhX2w4UGp6S1p2MjUtV2dRYldNN0w5TDZmMV9kWTNNQnR5N2xzOUVQNF8xMUREZTBPWEV3dkF6ZTBka3VobWQ0czNJdzJNeXJaSE93ZHdlVHFFOHFZVEsxOGFYNUVXcm50ZGt6V2prRXVhbGRGdjVCSTFjNHFGa3Zmc3pYRDRteDZnWk1HVEN2RzNTRjE3Z0VkUGhnWlE?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "title": "Krisis Politik, Raja Malaysia Minta Menteri Bertahan di Kabinet Anwar Ibrahim",
+      "link": "https://news.google.com/read/CBMiwAFBVV95cUxNQzg1ZE9JQkVmSXdqMlRibzlnMHVsRUtsNFpPby1ERktIRHlhWjZrZElPeU82REpnQ1dxa01aNDBmR3NTQTBnZ1FLM0xkR2JpR1pGRjNFSjBtM1VGX2g3TFhlYU1BdHlHV2szZTczQ2FicUY1cDdQLTFHZnIwNWMwYlJEbWZ1cC1oT3VkdkpCYWs4R1ExdzZxNHlIMFB3RERic2lUTkFlODhSZm9vaG9iY3hKZE56MzdMbm4tVVNLcFHSAcYBQVVfeXFMUGYxeXN2NkxLUjJBekZVc0ZHRDVweUtDaDBoY1FmTE9uLW1LX3ZWRDY3RXZjNHR0QkdPOEh4amVwb3JZS1JiWFNMcmZaaU0weW5ZVkxLaWJkN3Qtb0hqbWM4Q1Jfd1ZUVGNhQ013aXlqNHFzXzVUd3llYk5sakxCNmdHcmp0N2VXQVdsUWRLR1NmNVFwMjlIOWtGQTdvUlJCZFk0Wk1NTW1TQUxSb3VjOWJtRjlIVGxyVDZlSlRZVHoycERoSzdB?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "dunia",
       "source": "browser-scrape"
@@ -127,31 +127,31 @@
     {
       "title": "Garda Revolusi: Perang AS Terhadap Iran Capai Jalan Buntu",
       "link": "https://news.google.com/read/CBMipgFBVV95cUxQckdUQ0hEUVkydVhVbFlvSXRUblFabG4zcjVIUFU1cktGbTYwdTk1cWN6TGRkWDlOUk1lbk9NQ2ZYRjlaU3NPRzhmcDBxbmJqbEplRnAyOEhZYTR0dXdRZ1BBQUxzeG1KZkpiTlQ3c2Rta3dOdHl0VlVUQzI5XzRXdkc5ZEV4dFJnZElqWFM5a3hDYmRzSVNSSjRka1NVa0NyYm85dElB0gGrAUFVX3lxTE43Wm45UWlxWXhWck9IakZ3VW1vQlFLSkc2MHlnX0RTZmhDcnVCWi0tWU9VdktINUppZVNfZjhZbHhtUlpCMWxfMDBDQW1xX2tiSlRzZ2hmMUZNaC1UM1dKTjFiZ2M3UFJZbGI4SHJIUkZLOWdkZUt3UVg3MnBac0FZemktemNYRjNiMGx6TGNHT3gtRUFjYlBDMlZYY0hQS0Vxbm1JdWdvblJacw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-25T19:08:09.300Z",
-      "pubDateText": "19 jam lalu",
-      "category": "dunia",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "WHO Usut Munculnya Lagi MERS di China yang Picu Pasien Tewas-Gejala Berat",
-      "link": "https://news.google.com/read/CBMixgFBVV95cUxONzh0cVozbjQ3UjVoNk0xZTB1Vm9Ub0hhbGU4WFpWMDJXcng1cEJnMXViVzBzS2JNSUxaNFoxRlU5T19DVVR5NjhKQkoxUkppWW1KT0I3Y3lhUmI4a1JNNU9SSWNoRXR4bjJRNlBqSUh0d2xvNTA5RmpVTXl5YnVjVjBLcDk2bUxoODJvYndhcXY1bGZITlpMWUpoWHVaY1FYNnN2R0JSaVIzcFdqUVR1ZW9pbGZyOG5yVWt3cVh6NGMyUl90dVHSAcsBQVVfeXFMTXJVSHpUUnV3Y2phYmxNTjNJSk5Cc3ktNDZzY0RqdXp4d2tpb3Q0cnEtamNKWnFSSHZzcnREdkFlbU9FeFRaajhXckFabDFZZkpjVHVnNFJtdmk4LTJ3eDJLcExKWm1WbVR1Z3ZMelBnckxhSDYxT2o2ZUlFbFZfa29XM3BjVmxHVER1Q3VoNjlKZTFOWF9veGxvQ2g0QnNDUUlPNXJpWDRNNkdJSFJkTmVPaHlwNHFvYmZaRkFIZUxKZHdTSE9SemVjVUU?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
-      "pubDateText": "",
+      "pubDate": "2026-12-25T18:34:48.282Z",
+      "pubDateText": "20 jam lalu",
       "category": "dunia",
       "source": "browser-scrape"
     },
     {
       "title": "Israel Mau Cap Negara Arab Ini Musuh Negara karena Bela Palestina",
       "link": "https://news.google.com/read/CBMivwFBVV95cUxNSHBaX3RwcW9LUmJVQS1Ob0VPOHhNSlJCeHpSNlA2U1h5UlFOWFRQREd4LUtEVWpfWmxtNVBQTm5CLURFUXRuTFF3bjdaX2ZrM0tFRkxNVXV2X0ZfaWVFeTk2YnpLXzI1T0loeF80Mm04bmxoa242REJfTFlMODI3N2twajhsVUNrRW5RSFJtTHJCbElmYnV4WjltRi1iZ1RpZm54dnExT2dxeGN3bG4xYWtIT3VXemZrbFMzck9TQQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T06:08:09.300Z",
+      "pubDate": "2026-12-26T06:34:48.282Z",
       "pubDateText": "8 jam lalu",
+      "category": "dunia",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "WHO Usut Munculnya Lagi MERS di China yang Picu Pasien Tewas-Gejala Berat",
+      "link": "https://news.google.com/read/CBMixgFBVV95cUxONzh0cVozbjQ3UjVoNk0xZTB1Vm9Ub0hhbGU4WFpWMDJXcng1cEJnMXViVzBzS2JNSUxaNFoxRlU5T19DVVR5NjhKQkoxUkppWW1KT0I3Y3lhUmI4a1JNNU9SSWNoRXR4bjJRNlBqSUh0d2xvNTA5RmpVTXl5YnVjVjBLcDk2bUxoODJvYndhcXY1bGZITlpMWUpoWHVaY1FYNnN2R0JSaVIzcFdqUVR1ZW9pbGZyOG5yVWt3cVh6NGMyUl90dVHSAcsBQVVfeXFMTXJVSHpUUnV3Y2phYmxNTjNJSk5Cc3ktNDZzY0RqdXp4d2tpb3Q0cnEtamNKWnFSSHZzcnREdkFlbU9FeFRaajhXckFabDFZZkpjVHVnNFJtdmk4LTJ3eDJLcExKWm1WbVR1Z3ZMelBnckxhSDYxT2o2ZUlFbFZfa29XM3BjVmxHVER1Q3VoNjlKZTFOWF9veGxvQ2g0QnNDUUlPNXJpWDRNNkdJSFJkTmVPaHlwNHFvYmZaRkFIZUxKZHdTSE9SemVjVUU?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T14:34:48.282Z",
+      "pubDateText": "",
       "category": "dunia",
       "source": "browser-scrape"
     },
     {
       "title": "Iran Tetapkan Angkatan Laut Australia Sebagai Organisasi Teroris",
       "link": "https://news.google.com/read/CBMizwFBVV95cUxNSER3Rl81UVQtcEtrczA4Q0dFMHQ0ZVg1NU91WjJLOHk2S1Z5dmxBdUpqT0RuaDRSdGQtSzYzMU9UUmNyWUdCQ2pBdEFBYnMtV2VRd25aNUExYXZibzhiN1llY19pbjFaZVc3X2F4cEQ0dEtfTkR0eUFqWnRYcjlaY19LU0phZ0JVUF9OeW5HdFkwdHNCODdTVzREbTI5ZzViZWxiTWNFbzZBNFQxTWpTNkZIY2hiOU1zYVZ3RTR1LWdPakVtMGYtTmtRMlpDaHc?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T06:08:09.300Z",
+      "pubDate": "2026-12-26T06:34:48.282Z",
       "pubDateText": "8 jam lalu",
       "category": "dunia",
       "source": "browser-scrape"
@@ -159,7 +159,7 @@
     {
       "title": "Putri Presiden Uzbekistan Umrah, Bisa Masuk Ka'bah & Doakan Kedamaian Rakyatnya",
       "link": "https://news.google.com/read/CBMiyAFBVV95cUxQbmVJczJVaUpKbjRVVkRFSjYyeFNESS0yMV9BNm82WFd4WHZ5RVZCUHN6eEJFdmE5dmNudHprOERRVm43NDZiMFFfMlRzMFZUaFJtUzJBZUFoclZVNzJhRWdjbGZ2OU00aDJfQ3RyZV9wcmR4c2lXa3lrUnNqQ1FyRlVtSmhXVW00U1QtbWxxSDd0X2NETkxYOFU0UkVSbWZvd3RlSEpGTm5iS2dGVWZ6RmZ2UkJLam14S3BQVHhnWUlFbjhuQTdPLdIBzgFBVV95cUxNQnNsV2d2UkVpYmZEdG5FY2FXT2pvQmIzOUIwcXRQNDJpeVc5djljanJvWWRFS0dGYk1tcnMyNXhQN1NTLUtNQ2NTVzR6YWw1T1h1YXd2WTNaZXh2Y3AzTk1LM3huVTdUWGhZVmNGM3hCbGdINlpHWm9Pc1JwZmhfd283SXRGVThfZENKTEdYbVlSc2E1cnlSUVhXTXRJc0tZREhrT0xCeDU0YjRBREF2THBSeU1OR0lFUEdua09VMS1ueEh4SU00eEVxb3lDZw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T05:08:09.300Z",
+      "pubDate": "2026-12-26T05:34:48.282Z",
       "pubDateText": "9 jam lalu",
       "category": "dunia",
       "source": "browser-scrape"
@@ -167,7 +167,7 @@
     {
       "title": "Harga Emas Antam Hari Ini Betah di Rp 2,44 Juta/Gram",
       "link": "https://news.google.com/read/CBMirwFBVV95cUxOUlRpTUhtV25tLTZqSkpUZk5scXdYNUhlQ1ZmcjU0MG9rOU5aWGh3U2VaMEVmeDQtT0s3NXdlSFp6QVRFVW80UUU3dkFnNVpsRmxEb2JwQk9Md1l1azFzSFh0TG1YbmNqUlpnTXdTMkhYV25OYWRWd0FvWWhlTEFOSWtVSVg0U2k2MnFEcllFcktRMTVRYXQ5NFdLVEt0aTUtYkNTUm9KR3ZXVmo1MDVj0gG0AUFVX3lxTE0yLV8yZ1VqQ2Z6V0d1WmxkclhyejUxVm92TElYeDd5OEdwbl9LbkNZYW1OanFsa0RjY29LM1lGMlNrdThiUkpUR3FFT1JOZWJxSEdiSElGeGFscjRsTmRkcTZWdVdfam41WG1LVzhFRkwxem9wNjBJVWQyM1lTcWd0VlRnNlJJVk5hbUswejBzWkR6OUUxTVNhSGZjRWdvT08yZG4wdXFTTkhJVWRjYWRicVNKcA?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T04:08:09.300Z",
+      "pubDate": "2026-12-26T04:34:48.282Z",
       "pubDateText": "10 jam lalu",
       "category": "bisnis",
       "source": "browser-scrape"
@@ -175,7 +175,7 @@
     {
       "title": "Serangan Siber Makin Gila Gegara AI, 2027 Bisa Lebih Mengerikan",
       "link": "https://news.google.com/read/CBMivwFBVV95cUxPRldmVDlEM25rVnpGQXVMS1lCbmJuTXNqd1J0VG9uQXk1bUVpTGNreWhWQ2FhY2JKN29qZTg5ZE5jS1M5NmV1bzVENUptU1BvQnVrd3NuNEZ6X2kxVk5sZmNvSjZaczFlZjZZYWZYVlBBelJtM285RzNqYnhzNURhQnVRZFhYUmFObWM0WTdaM1FSeDVJQUFERmRUZWVTb0NsT0hqZWFKb1dFdWFhdVpJdWxBNHlrVFZkZHV5U3hfTQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
+      "pubDate": "2026-12-24T14:34:48.282Z",
       "pubDateText": "2 hari lalu",
       "category": "bisnis",
       "source": "browser-scrape"
@@ -183,15 +183,15 @@
     {
       "title": "Kenaikan Harga BBM, Ini Dampak Berantai yang Bisa Dirasakan Masyarakat",
       "link": "https://news.google.com/read/CBMiyAFBVV95cUxNazkybWU3S0dXdjQ5UFNPQVI5M0JINXdwcjVrVTFGNTRwVms2UkxFOW5na3VhTXB1X1c5SVB3T25jdVhUM2hXbEhhYlIzQjRnSHZPalE3UExmZlJnQ2NlNWRWOGxDOHdLRnJJM0hoTGRIR0dxSFJGRkVtb3lOX2NQSEdQQTlEeThlNTQwSDN0aTJ6NUpLNW5TdzNDbUY0Um9kbW1mWl9ENWFRenNQS2tFZFh2UGxoclJSRnpFajRfekxFdGpCcWFjUg?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T06:08:09.300Z",
-      "pubDateText": "8 jam lalu",
+      "pubDate": "2026-12-26T05:34:48.282Z",
+      "pubDateText": "9 jam lalu",
       "category": "bisnis",
       "source": "browser-scrape"
     },
     {
       "title": "RI Mau Perluas Kawasan Industri Bintan, Investasinya Rp 166 Triliun!",
       "link": "https://news.google.com/read/CBMiwgFBVV95cUxPZDAwWHJLWFZlTlBnUDMtMzVYOVV4Y0xfZmE1NGRCVV9XLUpZZHZoRjA1Vk90UEpLY1I5cU4wQW1DOEktRmdHbUJFX1l4alplMWRRU3N1cmJDZDRaYmVCRXBLUkhyTDFCME9vUEFETGpfdUt0U1hMVGI1dVhvLVZfWE5VNWhDMDJ3anF3S1dBa0NpVWhUSVgyWW5CaEc2NFhTUFpnQk5xNDNfUkg2SUYwVmtkRlJCNkJVYzFiWENhVTBnQdIBxwFBVV95cUxQUlNLNV82RDF2TE5Ya3NoMEZ5bTltZ3M2R1RjdnhSc21NY1dyd2JyNHVjUWtfRFZ3VTRIUGdHcWptU2tGNXZZSXJiXzRlbVBfZko0TDFmd0UyWXV4WHRaQXptbnNFRVIwTDRCS1VCdXJMWkllU0dmRC0xWExLVHNGQS0yMFA4bzBBRGx3d08xTy0yMG9aUlp4czgxWDZlcVFDdG1BZUNraVhGaG11VFdyRE9uR3F0NkpNYUM2OENQZHUzbTVSYVg4?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "bisnis",
       "source": "browser-scrape"
@@ -199,15 +199,15 @@
     {
       "title": "Harga CPO Malaysia Menguat 1,15%, Catat Kenaikan Mingguan Kedua",
       "link": "https://news.google.com/read/CBMinwFBVV95cUxQV0tUMlBmLVl6c1BkWDEyZXRHN2xQQWtvampCbkJmQkFSN29rYWZLYkN0UWJJdFNnampKbkhRQlJHMHZ6c1BGVUtveFQwc3EzVXVXaHRiQmxPXzA2T2tIdGYwVXlKOVVnRFhNc3pPTkNVRFVOcnJESm1zR19hQXVyWGhqbEQyLTItcWtsbGZwd0RTSmNRRkxOcW92dkZ0MGPSAZ8BQVVfeXFMUFdLVDJQZi1ZenNQZFgxMmV0RzdsUEFrb2pqQm5CZkJBUjdva2FmS2JDdFFiSXRTZ2pqSm5IUUJSRzB2enNQRlVLb3hUMHNxM1V1V2h0YkJsT18wNk9rSHRmMFV5SjlVZ0RYTXN6T05DVURVTnJyREptc0dfYUF1clhoamxEMi0yLXFrbGxmcHdEU0pjUUZMTnFvdnZGdDBj?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T00:08:09.300Z",
-      "pubDateText": "14 jam lalu",
+      "pubDate": "2026-12-25T23:34:48.282Z",
+      "pubDateText": "15 jam lalu",
       "category": "bisnis",
       "source": "browser-scrape"
     },
     {
       "title": "Pasar Modal Bersih-bersih Usai Disorot MSCI",
       "link": "https://news.google.com/read/CBMimwFBVV95cUxPZGpMblFqNksxSGJmSmMwVVdrV3doRlMzdTZaenFPWkVrRldCWi1ZMWpSSlBDOE5kTjlTcVJqWGx1UUxaVldDSUJkSXZ2b2wwa1pHNERpemZkamhYZml6YUdPV05MaGhTZlc2TVM2WnNqdHRwWlYzd0QzX0pIMm8xNDZPT3VFaVF5R0tzTW5ENGV0cGJtbUNPYTV6WdIBoAFBVV95cUxQdURCZ3NzXzVhaEZGbGJqMmpHOEgzM3RXYW9scUhwUzBSaGZYYWpCcW5VLURLZzByTlZ6dlN3cWd4QWZpNDFGNUxNRGluam5QV1FaMHhmSnd6RnFtakdPVWMzNmxGemc4al9qQ1lSclNVcEQwN09fRjhsOHd2ZlJZbU9iYXljNkhFU0xsRnV0bnNkQ0pwVm55S2tnbF8xVlhr?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T02:08:09.300Z",
+      "pubDate": "2026-12-26T02:34:48.282Z",
       "pubDateText": "12 jam lalu",
       "category": "bisnis",
       "source": "browser-scrape"
@@ -215,7 +215,7 @@
     {
       "title": "Asap Tebal Selimuti Kabin, Perjalanan Surabaya-Jakarta Berakhir Kembali ke Juanda",
       "link": "https://news.google.com/read/CBMiwwFBVV95cUxOZmlJa2NZZ3daZlpoakRLaXcwb1N1UWpPcTVpcVZMaGhidENJV1d3N0g2VVAtbWJVN3JnamdWakNrbGp1TXEwNjhWRm10ZTFxeWtTSlZSZ1RQM2RDQ0tzMkNnQzBNejNDdnJtaURrUEQ5cjJwYldOU29BVGFxdTRwMnBXbkZDUExKNE5IX1hzMUIyTUxsc1pybjhKd3ktMjktQ1ByZi0xVFhrODAzMW1mQTB2NldvSVdGUk9SME9JWWY4VknSAbgBQVVfeXFMUExVRXJhX2ZiQkl2WGUwRmNqRnk5M0xTNGNSdEFNVzVCRWlwUDJTN3c3SkgySUQwdW5fTThhMUFLcnFsWC1SbnFFbVVRT2FCSnpmV3hLc2NDWTFpYmxGcDRzYU9DOUZ3aTY5OXFueDBmVXE4eFRjTzlMUGFyZVd2WDZFcTh1NVB0VkNRb0VkTE1iQVI4QkVjZEJCbk41aHhZaXhJLUozTGhQakw1c0Vnc2dqVGlhYTNmXw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "bisnis",
       "source": "browser-scrape"
@@ -223,31 +223,23 @@
     {
       "title": "Mulai 2027, Ekspor Sawit Wajib Melalui PT Danantara Sumber Daya Indonesia, Hak Ekspor 2026 Bisa Dibawa",
       "link": "https://news.google.com/read/CBMi1AFBVV95cUxOeHc0ZmR0VFY1cnZZRWtiR3BSSGJkV3NYRDJpS1RYdVRqdlBQamQ2MlRfYm02eW5DSjgwQlBkYTJIejBJYnZNRVFLMC1Fc3Bpd29hSUpmckhGX29GV2ZiOC02T1hmbGg5WTk2MVlGa0JmejJ6NllDMWlReWt1cWM5U2RPTkV1MkhRY3N5ZGo0eWptN1Z6ZmRNSkNka2w2WUp4NEx0Z0dreTcxdl90bFVBb1IySUgwUWNUcjYyRERwbzhpemJ0aWVLdHJjY1RMb2Vqdm1vb9IB1AFBVV95cUxOeHc0ZmR0VFY1cnZZRWtiR3BSSGJkV3NYRDJpS1RYdVRqdlBQamQ2MlRfYm02eW5DSjgwQlBkYTJIejBJYnZNRVFLMC1Fc3Bpd29hSUpmckhGX29GV2ZiOC02T1hmbGg5WTk2MVlGa0JmejJ6NllDMWlReWt1cWM5U2RPTkV1MkhRY3N5ZGo0eWptN1Z6ZmRNSkNka2w2WUp4NEx0Z0dreTcxdl90bFVBb1IySUgwUWNUcjYyRERwbzhpemJ0aWVLdHJjY1RMb2Vqdm1vbw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
+      "pubDate": "2026-12-24T14:34:48.282Z",
       "pubDateText": "2 hari lalu",
-      "category": "bisnis",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Usai Ajukan Bangkrut, Badai PHK Hantam Perusahaan Motor Listrik Ini",
-      "link": "https://news.google.com/read/CBMisgFBVV95cUxNWG1tSG1ZZDVzdE5kcGJWZm14alZIVTBWTXpjcWRvTUs1VWxlT0tuWGRXajNzYVhtZmlyaFVOeHRRLVBCcVVDanNXUTFVeERWZWNpZmpwbXN1Uzc2bzRkNDNlT3RONU55M0NqbF9vTDhSMFhDaFd6cHl1TFRqUEJvdUVDWXNTbzdoY21jc0c5LUVPY3ZFdm5zX3VSUkVFMmROWExKS2hPM0o4Z1VyeGprN2x30gG3AUFVX3lxTE9KUEVEUURQdTVfQl9RdWdLNlUtbFFyM0E4eHJBQWpCSmlLa1hCQVduOUFGWnZGcFluZ2FUVjRPVElBLWVCVFVkY0pGeVBVa01zdGZnelFuSDhDV1BpUklMaEtWdk9SSVBYaFJ2S19ncllZbExfNkY2eE9Kbk5hRGlWN0ZfeXJQVUxrQUNlckZ2NHFYaExJY1N2MWRweEd6WUwwdHZVak9iMXY3bDlMd2N3Q2tqNEx4TQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T12:08:09.300Z",
-      "pubDateText": "2 jam lalu",
       "category": "bisnis",
       "source": "browser-scrape"
     },
     {
       "title": "Makna Dolar AS Tembus di Atas Rp 18.000",
       "link": "https://news.google.com/read/CBMioAFBVV95cUxPSm5wdEhycVkwdUR1UWJuUHBwT3ZYVW9SUXM0aG56NmZ5ZjZxdS1ob290N0M4TU5Vd3ROdkdQd1hIUUNDLTRyREZSLUIyU2VyQXFiTmhKWUZXWUs0eXNnOWNHTnFPRkRDR1dHR1RCTFFmUlhqdU5XX2hxcmFmZS1pclBJUkk3eHZfREgxV1pwV2NZdDFCdnUyRmZ0TFB3NS1Z?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T00:08:09.300Z",
-      "pubDateText": "14 jam lalu",
+      "pubDate": "2026-12-25T23:34:48.282Z",
+      "pubDateText": "15 jam lalu",
       "category": "bisnis",
       "source": "browser-scrape"
     },
     {
       "title": "10 HP Samsung yang Rilis Tahun 2026 serta Harga Terbarunya",
       "link": "https://news.google.com/read/CBMirAFBVV95cUxNblV1S3YyNEtQMWhMalpFd0RkVW5vMU11ZE9wNHc0Ukw4XzR0NDRBYnVkWTFBMXVkUWJPTFdpUHFiQjNfTTJldDlqQmIxNHBxYXpIcHNQWkduUjF4bVd1VEl1Uk5fc0FYRDg4eS1QZ2JyMjBXaFl3WlZsVHl3LXk4THFLdnhGbUw2aVhZSEdmNmVkaEl6WXMwbXdhMGRDUUV3WEVXeVBtN1Z0WXdL?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T07:08:09.300Z",
+      "pubDate": "2026-12-26T07:34:48.282Z",
       "pubDateText": "7 jam lalu",
       "category": "teknologi",
       "source": "browser-scrape"
@@ -255,79 +247,87 @@
     {
       "title": "Dark Project Hadirkan Headset Gaming Eteron Wireless Yang Bisa Hidup 24/7",
       "link": "https://news.google.com/read/CBMifEFVX3lxTFBSMlltZ0QyRmNmSXRNVnBlTWh4Y29uWEJDY29KdVV0S1pvZkszMHJvelZsS2t4ZkNLTXdXWnI0WXZPa3Z6dEF2VTh5ekFVSUh0TzNJcGZrME5QZ2JvWTZPOFlWTVBpUGhtSHdLRjI3V0kwcnMxQW11eF9PVUo?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T13:08:09.300Z",
+      "pubDate": "2026-12-26T13:34:48.282Z",
       "pubDateText": "1 jam lalu",
       "category": "teknologi",
       "source": "browser-scrape"
     },
     {
-      "title": "Samsung News Dihentikan di Inggris, Ini Dampaknya bagi Galaxy",
-      "link": "https://news.google.com/read/CBMif0FVX3lxTE9jNUF1SlFuTGZaaV85OXNYektJZUtYRDJmblUtdTNlbG9SLS1Ndl9hZFNsdzdMY0haWm40a1NsWVpFaGpONzYtSFVrRkt1X3ljeEVSek1DaFI3dGR0SXdUWS1seVhESjZiZTdPZXdZNllBRElmNVNKMlU2SjdNeTg?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T13:08:09.300Z",
-      "pubDateText": "1 jam lalu",
+      "title": "Silicon Valley membayar penyihir dan astrolog, bahkan di OpenAI dan Meta",
+      "link": "https://news.google.com/read/CBMikgFBVV95cUxOVXBmYzhEbUdtd085LVdKR2hsU0k3V292ZERzbEVNNG9EbW9zU3FrM1F5SWFPdmhrRGJiLVJ1OFd3TlYzV1FZLVI1djBMeEVRVWgyM1MyVVQ0R3FWMEo2MWVCeWVsRmJvbG9EQW9XQUpYZ1VrcGFESk1PY05FTHJ3RWdLZXFnQ1NNa3dkdWtZRnFWdw?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T10:34:48.282Z",
+      "pubDateText": "4 jam lalu",
       "category": "teknologi",
       "source": "browser-scrape"
     },
     {
       "title": "Oppo Tampilkan Harga 11 HP pada 26 Desember 2026",
       "link": "https://news.google.com/read/CBMiX0FVX3lxTFBQb05udXBEcmN4TU1lbFIwakxhbHlPeWhIS3lOWkxhZ3FWTHJpWVBMUVdvOVFGTF82UjZiVFYtX2F0OGNxT3NQeDFJU3NTVUtVNE14dTloUnFNYXc4Nk93?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T12:08:09.300Z",
-      "pubDateText": "2 jam lalu",
+      "pubDate": "2026-12-26T11:34:48.282Z",
+      "pubDateText": "3 jam lalu",
       "category": "teknologi",
       "source": "browser-scrape"
     },
     {
       "title": "Duel HP iQOO 16R vs POCO F8 Pro: Performa, Baterai, dan Harga Jadi Penentu",
       "link": "https://news.google.com/read/CBMivwFBVV95cUxPZ3RCUFNmMmo3V2V2enIyM2ctc1RKTkxfZTAwckR6MTRtTFVYNzBQNW1SR3FLM282Zm14bHByamJBeXgtbmZ3cF94UHFudE96NFVVcEt5Z24xUWEweEJ1T2FXWENhZzU1NDYyWkhaODRBRi1PT1llaGZJbjEtOUJTeUJPOEl4X3BpbXpuZWJYbDY3dDZ6cktMUmdUaWFEcExydktLX0hSS2VteUV5a2p1ajdiWWN0bHNmX2xkRXEzUdIBxAFBVV95cUxPZjNLRVB3Q3FDS2R4dVRqczB0cTF3M1RsU0RkbDUybHhMaTlLTkdfTFVYUXQ3bmVCNGpqS3FRNkRQeGI3c0duV2JqWE5Gam9ybFpfb2pFU0VYcHZxVWNwbWRNUDZKSm1GczJKN0NfZzd1WWM4aVZCNno0QTRBbThzWXhOYU94RTB2cU53NW82Uy1IbG10YWJqc2V3d1ZrRC00OGZBTHhfR0dzeHJfWVhvQ2pIbUkzMlhJa0NYekZJa1lOUVhz?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T09:08:09.300Z",
+      "pubDate": "2026-12-26T09:34:48.282Z",
       "pubDateText": "5 jam lalu",
+      "category": "teknologi",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "Samsung News Dihentikan di Inggris, Ini Dampaknya bagi Galaxy",
+      "link": "https://news.google.com/read/CBMif0FVX3lxTE9jNUF1SlFuTGZaaV85OXNYektJZUtYRDJmblUtdTNlbG9SLS1Ndl9hZFNsdzdMY0haWm40a1NsWVpFaGpONzYtSFVrRkt1X3ljeEVSek1DaFI3dGR0SXdUWS1seVhESjZiZTdPZXdZNllBRElmNVNKMlU2SjdNeTg?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T12:34:48.282Z",
+      "pubDateText": "2 jam lalu",
       "category": "teknologi",
       "source": "browser-scrape"
     },
     {
       "title": "5 Cara Mengubah PDF ke Word dengan Mudah dan Praktis",
       "link": "https://news.google.com/read/CBMiYkFVX3lxTE9fU3p1NEZxSHM2ekwzSDZvX2lTMkt1dVItV1ppUEI5dVhTS01nUXhuR0JKT3hlQnpja0MyeHhxQXhpcm5tUTZ2eWxZdDZCcGZhRFpnVFhrZVE1dHZSemJXMU1B?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T09:08:09.300Z",
-      "pubDateText": "5 jam lalu",
+      "pubDate": "2026-12-26T08:34:48.282Z",
+      "pubDateText": "6 jam lalu",
       "category": "teknologi",
       "source": "browser-scrape"
     },
     {
       "title": "Huawei Nova 17 Resmi Meluncur 5 Januari 2027, Ponsel Layar Lebar Jadi Kejutan Utama",
       "link": "https://news.google.com/read/CBMizgFBVV95cUxOSy1JN3dHdGM4aGtnQTU1NVNHWFhPX0NPdnFVMUIxY0NSdVhGS2NqNTkwZFh6OG9fRjlfOHpDNDc1LTZuVE9HT0NrOGVYOVVJelNkSG14SXZjNXNIenhLVC1wQU5iUXVjSi1RSVpyc0IzVUFqSXVvZTMyY0pFbXFkVEw1Z3NMeXpESzBRUWZwcnh3TUlKS3NyS0dGQ05LYmRoc1A0a1VScTNNeDViYXMyUmpVb1pzZWRveHpEMzhOSEFIZ3VkcndlUGRMM2U5QdIB0wFBVV95cUxNNU5VN05hMktObjJCVW9nVV96N1NWeU45M29XMUxFTHFhblVJdjgtM1d4VGVIUzA1dVVmZDZzb3FQd2tYa3FQbWNyZEh1dVVzeTdhalVjV002SEJPU2lkVnNDR2tIb0c4ZUExeF9OTFdhWVI5dkVoSHNQaGZFeWtVVzhWNy1zZjJvTEtodTFTOEdwU1ZGQ1dLQS1vYjUtSWNCWWZNYXRRZExzVUFGV1M3cUF3eFdrbXFqdmdXaThaZC1mQlRpUHExZVZ2S0tkVHg1dlhJ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T02:08:09.300Z",
+      "pubDate": "2026-12-26T02:34:48.282Z",
       "pubDateText": "12 jam lalu",
+      "category": "teknologi",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "Cara Mengubah Tampilan Android agar Mirip iPhone, Mudah!",
+      "link": "https://news.google.com/read/CBMingFBVV95cUxPUUZKNEM4NHVBTVVwaUFPdl9YODY5U0FxZE1JNDk1cUJUVjlSekltRlBJU3NHQW53T1ZIQVhRbDZDcUlFNlR1dEQ3UmExeHVMaEZVMXpWMzI3TERGdkZRbFp0Yk1RdjExTUdVMHFFU2pnX0N5ZGU3RUFuMndrb0R5TnRtaUNxbUl0ZE1Dc3h6OFhMeXJvclEya0I1NTB5dw?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T11:34:48.282Z",
+      "pubDateText": "3 jam lalu",
       "category": "teknologi",
       "source": "browser-scrape"
     },
     {
       "title": "Tablet Murah Nubia Pad SE Hadir dengan Layar 10,1 inci, Dukungan 4G LTE",
       "link": "https://news.google.com/read/CBMitgFBVV95cUxPOEVSUUhPNU1uRUNrd0RrcjlWRHNmRTZyNmFtTlMzeWZFUHV6YXFDSUQycWF1R1R0SDB3cnV5dThDRUIwNVFQMFh4Q2QzLVlvRE9wZllDd3RRbW05T0VQOXZHX3dGWmV1Z2RoRFdYNnNOR1N6aUFKZ2ZPbWQ1S3NWM0VOTmFjVUkxMkNnRGN6WWRXSHBld1otSElWbUVzNHp0akpXREx2SDlRanlBSEczU1FZRU9PQdIBtgFBVV95cUxNWDRmLTRsQWQxcERBMGJQNmNrc0dkVDVjMDlTQ25wRjBfTThjdXNuWWk5T0FMSTVWWnRZT2RiSWlCZU1vNDhhbWFSLXpjUkZYRGRHRGVDNXZLcWlGMmpJYzlaZmhZZS1PRlRnU3pGRzAyTlhoZTRBNllHWnVXOGtUZktscVVMZFZPZTJMXzVfVU5WWE1LOEtBQnU1dzhBc2w3ak9JeDVwcVZ4TWhISk1YR2FUM3VfQQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T09:08:09.300Z",
+      "pubDate": "2026-12-26T09:34:48.282Z",
       "pubDateText": "5 jam lalu",
       "category": "teknologi",
       "source": "browser-scrape"
     },
     {
-      "title": "Apakah HP Flagship Pasti Tahan Air? Begini Penjelasannya",
-      "link": "https://news.google.com/read/CBMilwFBVV95cUxQRGlaUlVFWmU2MElQVFRoWXppVk9LbVE4X0NfMkh2NGdtRFRGQjZ4RGZPTWNIRS1pOGczTGNWRzh3Tl9iaDVDZDdkNmlvUF9lbVpzZV9KNGo5M0JZekxhZkdLY2NNOEdId3o2VFJaQ09DaXdhQXhLYll5Tm8taXhKU0tqXzVBajBfWGxwTEZnSlJHeUp3TFNz0gGcAUFVX3lxTE5oMzB4RU1kU2RLWnBuekdHSmpJQzltWDZPS21SQUYyNVU5YUNxUXVEVkZwcmh4WERIbXFVSGNQdmRQU1M3YmttTVB3OFBWOVI5T1hyWW1OUjlyZVdYSGliNVRGbnNDcjFGaUJJVXgyNGpmbXpyNmxuVmpFLXhTaGh6NThFN0FmcHA2UWxkNTVvbE5qbWdBSnhldXROcg?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T13:08:09.300Z",
-      "pubDateText": "1 jam lalu",
-      "category": "teknologi",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Project G.G Hideki Kamiya Ditunda, Ada Apa?",
-      "link": "https://news.google.com/read/CBMickFVX3lxTE1UQlJFWFhyM3VFaXFHVFI2eWFINEQwSGtobnB3S1hxM0o4cDBfc2xvdmtTdEdrcmlWY0RNYnFVUkFHSlU2ajZ6WEtFMThCWWctbzZ1dHVLbDBtUHZnN1ZFajZNbU04TXlWdVVDSnlVYkxpUQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T08:08:09.300Z",
-      "pubDateText": "6 jam lalu",
-      "category": "teknologi",
+      "title": "Anya Geraldine Nikmati Single Era",
+      "link": "https://news.google.com/read/CBMie0FVX3lxTFBONU92alJKekdiUDRHMldIbUZtMlBVLXZHRmRzZmpvelpqZDJaRHNFbnRrZjlNSGF4bGV1djJ6UTh2eXRYeTUxT0lTb1hGaVJ0eEVDRDZhQWhFRDh2UEdoa01yUmVYRGplbEp0Y0c2WE13akVWVmQtVHBxWdIBgAFBVV95cUxQRHAwYkZqM3VmRzRKS3F1SVg4Z1B6U1Y0OW5ONHE1TExTODRBTmJrOUJJMzMtdXc5Q3RodXVDTDBvY1I0amR0UU1YSG1zUHpGZEFfS3VvVmx2TzR5UzlSZjdQVzRHM3p5V0ZQX2FTNVU3eUQ4TWlJeDRUbW5ocDl6aQ?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T12:34:48.282Z",
+      "pubDateText": "2 jam lalu",
+      "category": "hiburan",
       "source": "browser-scrape"
     },
     {
       "title": "Ramalan Keberuntungan 12 Shio di Tahun Kambing Api, Dimulai 6 Februari",
       "link": "https://news.google.com/read/CBMingFBVV95cUxQSVhXVUVzbEJqaC1tVGlESkthR0FxR3VJdVowR3BxUENiRlRrb1pNakhBLXdfaW1DU3JENU9SSTFKZXh6RWY4THZNbG5DWEZ3UWM2RlhRYXR4XzAxVTY4LUQyZW5lVXliUVhva2lmUmN0SHlrODUyNGctYnBSMUU3dG1HVWk1Um9PWWVqNVMyYXhzd0VMSlRRa2ltTHZ0QQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "hiburan",
       "source": "browser-scrape"
@@ -335,15 +335,15 @@
     {
       "title": "Most Popular Sepekan: Pengakuan Megan Fox Soal Kehidupan Seks, Pilih Selibat",
       "link": "https://news.google.com/read/CBMiyAFBVV95cUxQUk9uRzluZGtaMkdBMnBqM2Y1Vks0emhDMU55Y21FSWluelNpa0M3dmd4bHdUNHoyaDg1djZqS095b2ZMUi1FSmZCNi1hSGpnRVV1ZmQ5a2pxcldMeWtDaGxFMHNOdnlHT3B4ekVXc3lORUpoMnUtWHd0OGhsNXJZOG0wWW45VUJsYjV3Yng2dkZxN0x0ekE0UmEyUnQ4cnd2QktvbnVuVV9FWWtsdzdUWmoxRGkwUTVGVTgxNm15anZWYXB1eWROd9IBzgFBVV95cUxORmNLMnE4d3lmX2hNMFhScUZzZ2J2cWxsbm02dmxQS01TQW9femxhVU5wQnE3NzJoQ205N2J6NnZxa3hzTGlZZllFbUh6bnhYT3M5TmlqOElvbWVOcUxlN2NxNWw2bl9EQnNMNnZXX3FvdTFKdlh0dEV4WlFTTTJSWWpnS1B2c3Fmc2RyN3VGbm9oSlJxNjB4OTFXVlBwTXhsc2s5MEJ0NmttYms2ejVXdmEyNGlnaTE0N2RKSVdqTkhYcmtzd2hra0k0X0x5QQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T12:08:09.300Z",
-      "pubDateText": "2 jam lalu",
+      "pubDate": "2026-12-26T11:34:48.282Z",
+      "pubDateText": "3 jam lalu",
       "category": "hiburan",
       "source": "browser-scrape"
     },
     {
       "title": "Andhara Early Harap Segera Dipertemukan Jodoh Terbaik",
       "link": "https://news.google.com/read/CBMilgFBVV95cUxNcVQ2MWE3b19zbUtacjl1VkFYci1YUmJTcjlwX2dIVG1OY25PLTAzSkdKS2dhNE9lbGVNT2Q5Tm5qdXlYT3Vua2lXamdwY1QyWFFYMW9aUHNad3NNbmFHaDhxaGx0bHhrTTk4eS1FMFFSOWc3R0lJZEx5Ujhpdk8yRm01UTduVndfd1lJejllRnIweWVia1HSAZsBQVVfeXFMUFdaNU84ZkdwTTlqanNOelM5LUhfSVVfa3V2M2ZZQlg1a1U5ZDVqVV95TV9EdUthM29qU3FPZnFIWHYxQ1dIM2VOVjZmZG1Kai1ESzBtS3VDMlRVT1oyZ1FWejdycmZUeThsdEJNSHROVlNGUzJ2RU9qWDRHMUl0ci1KeVlDWXRncWhKbGZBLW94bm9iejg3dkxEQjA?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T08:08:09.300Z",
+      "pubDate": "2026-12-26T08:34:48.282Z",
       "pubDateText": "6 jam lalu",
       "category": "hiburan",
       "source": "browser-scrape"
@@ -351,39 +351,39 @@
     {
       "title": "Daftar 10 Film Indonesia Terlaris 2026",
       "link": "https://news.google.com/read/CBMipAFBVV95cUxNeEp6bVpCOTdXcXNXV1JnME9CNFYtVUc1TTcyVGJBa1h5Qk1SejMxcEZZZGJpbUlnd3JwTlRqbUttRGZPWDJLY3pPYnBhZXd5Qm9OUzc3OE9OSHBpWmJCcnZWeE42d1loaERWTXk1MU9ndTNkbklleURhSGQ4ckpOQ0FmTmpIQlp1Qkt5aGV5UkpCN01QSXhQNnlURUZVWmVHSi1FWdIBqgFBVV95cUxPd2pXaTZ6WFYtU1lsZ2JWVTdqbVExcWpBcEZGSTJ0X3JIU2t5XzNvX25kSTZBdER5d29MTEluVVhwelZoX1lTelZSUnRlYS1vVjJfRjk3bzF6b01kSkJCc2N3RDU3OFk5b2Q4ZEVKb3AwemdVRFJvMjlrclVrbDNucmhzSC11LU5GRGdfYWc2TXdPZUlhWmd1cEh4NUJ6RG9HVW1naGpzTllOQQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T04:08:09.300Z",
-      "pubDateText": "10 jam lalu",
+      "pubDate": "2026-12-26T03:34:48.282Z",
+      "pubDateText": "11 jam lalu",
       "category": "hiburan",
       "source": "browser-scrape"
     },
     {
       "title": "George Makin Tinggi, Charlotte Makin Anggun di Perayaan Natal Kerajaan Inggris",
       "link": "https://news.google.com/read/CBMizAFBVV95cUxQaWJoZ2hJaGp1SzZNTHpVWHR6NEdIRnBlZ19JQ2w0al9nekp3c0ROUk5sZ0xvNkxFTE44V0JqTGh2QUx1MkREWDRleU5lZURCTkFPUDdqVEhvcDVCdEFiN19UbmNHcUwwNDh2a2JvWnpkWHMzc1h3ejlJdjBDM203ZEdrZUdLUDdjcUR2YV9UR1NOMVpGakZyaVNNWkJKcWxvdHdULXUzRHVrNDhWMEljQXVDN3o2dGdfTTFiMU9IWHByUkx2V0x2M1pycW3SAdIBQVVfeXFMTWpDU2NwclJacWJ3ZXQ5Ymh2Um1vaWxYY1BMazItckh6cHNTcWdfWTZQdnFNcENNam1kOHl2dnp1b09NTWJnQWJPQUVOXzZHTUlHWVN6eE1zVDlCYnRhU2xNeHFSdTZ3X2RiZDM5MnRsaHU4NUdPMEhoNkpOWF9FN2EyV2VVQ21LR2wzYWcxakZRcGZoWk03YWxEWTY2Rm5zZ1BSMnpWUmdUQ3loWUFrbTZLUDlXR1J6VzJLS1IxY05RV1Q1N0ZmOHpCNmEwYno5dEVB?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T01:08:09.300Z",
+      "pubDate": "2026-12-26T01:34:48.282Z",
       "pubDateText": "13 jam lalu",
-      "category": "hiburan",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Jelang Konser di Jakarta, Intip Outfit Mewah Jungkook, V, Hingga J-Hope BTS",
-      "link": "https://news.google.com/read/CBMivAFBVV95cUxPUVJNTzZSaHZaWVVkeWV2aTJuR3hBYnVoN3l3Y0NHN0JFaWRjRDRDMjJfM1lqak9Mci1kV3dfMm9iUXlkLU9kNXBvOVY4Y3I5bXVNMmg1bmE1dUx3Qm54RWlfTjRyaF94Mkw5Y09xTmY2ZlROUmxVQVZNRENxY0tYYlNaN2RrQmdjQklmTGRfajBRWXQ4eXdac0lxcXRpUlc0eG9pZU5BQ1o5SVluSFllck1TQ053WFZlaUJxR9IBwgFBVV95cUxNTXpzOVJNN1RqSzFBRkNjdWdMVXJhMUxCZGVpcTVPWTBSLWVxYUxXRVdRYk1CVlMtakRMQUlhX2thdnZlWjhnM3FCT0dWYjVob3cwLVBONEN1SDZ2bTBHN1NJeWZQZjFlcmNxemtCeFZicmxvNUlTOEVYT3ZDNEdMZ2NncVkybkdsV0pocWljS3NndWpQeXlmQ0N2anlxWk02X0VXbXUwQm5ZUmN3Z3o0bDF6UWRwSnRIc2lYNC1DNTVCQQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
-      "pubDateText": "",
       "category": "hiburan",
       "source": "browser-scrape"
     },
     {
       "title": "Film Scarlett Johansson Tembus 10 Juta Jam Tayang dalam Sepekan di Netflix",
       "link": "https://news.google.com/read/CBMitwFBVV95cUxNTjgwOTJINTI0X1RnWV9MckFGdWFXN1FUZkY3NjFBdXlKTDcwcW9MQzFyZWJSQXVWWnZLbXJHUWtodHV4Zml4X3VRenlKanNHX1NTRHBESVp5VUIwTVBva05WUFBJT3lnMHQ1Y0xVZWNEdGZvVGZzd3BmYW1sOWZxSjlyZmh5ZlJwSGQ4eFYxcHJ4bDdiV0Y5RWRNUktLcmVCS0xHSS1ZcGhsR3NmakxjNk5NRWVlWFXSAbwBQVVfeXFMUEtWV1ZBalhRbGN3emZMc3NQdmQ5c0lRMzFIUEh3N2U2b0NTZDV2VHZ4ZXYzYUxNc1oteUdDMFE2eEtmNzZBNjRON3NyRGc5SXp6aHEtdFh6am5lUm5MaG5LY2I3ZUJCcGs4NUw0RTAyekE2bWdRWHYwMndEWTE3Wl9Ua0ZDeVgzdWd6SVZ3eFJOTXJnY2lNNjJUSVl6eWZtZUZQQ1JET2diTmlXcmd6eWgwUlhJY21BMy1xTDA?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-25T15:08:09.300Z",
+      "pubDate": "2026-12-25T15:34:48.282Z",
       "pubDateText": "23 jam lalu",
+      "category": "hiburan",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "Jelang Konser di Jakarta, Intip Outfit Mewah Jungkook, V, Hingga J-Hope BTS",
+      "link": "https://news.google.com/read/CBMivAFBVV95cUxPUVJNTzZSaHZaWVVkeWV2aTJuR3hBYnVoN3l3Y0NHN0JFaWRjRDRDMjJfM1lqak9Mci1kV3dfMm9iUXlkLU9kNXBvOVY4Y3I5bXVNMmg1bmE1dUx3Qm54RWlfTjRyaF94Mkw5Y09xTmY2ZlROUmxVQVZNRENxY0tYYlNaN2RrQmdjQklmTGRfajBRWXQ4eXdac0lxcXRpUlc0eG9pZU5BQ1o5SVluSFllck1TQ053WFZlaUJxR9IBwgFBVV95cUxNTXpzOVJNN1RqSzFBRkNjdWdMVXJhMUxCZGVpcTVPWTBSLWVxYUxXRVdRYk1CVlMtakRMQUlhX2thdnZlWjhnM3FCT0dWYjVob3cwLVBONEN1SDZ2bTBHN1NJeWZQZjFlcmNxemtCeFZicmxvNUlTOEVYT3ZDNEdMZ2NncVkybkdsV0pocWljS3NndWpQeXlmQ0N2anlxWk02X0VXbXUwQm5ZUmN3Z3o0bDF6UWRwSnRIc2lYNC1DNTVCQQ?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T14:34:48.282Z",
+      "pubDateText": "",
       "category": "hiburan",
       "source": "browser-scrape"
     },
     {
       "title": "7 Rekomendasi Drakor Romantis Terbaik Sepanjang Masa untuk Temani Liburan",
       "link": "https://news.google.com/read/CBMitAFBVV95cUxPTmtZb2RXQ1lsdElsZWYzamhIeWZWMXVZd0Z6R2FVTENhS0lsZXJpUVpsbVVUNkVNUjN4dl9fX2x0YkJib0RJdi1yM3ZYZXV2SlpXQ0ZxTFVYZDR5WWdESmVDRVhFTVJHVkN3d3dzcTJqa1BWd3hWRzhZUFpWbnpCWDNzdmpiWjNzLWd6RDV4ejEwdks5MEhLSzl6NVg0elZROVpMdXFvZGktRWJiSVNObGVWTE_SAboBQVVfeXFMT2pJd3pTbER3UE5NTVpTdWllV3ZyczJXVHFaVnlQNDZWRGtVWkN0Y1h1ejlKUWtEaEo3ZURZbUpvcGtrUExpRnp6cmM2YkNfeGNvcW52QTZQaTByMGxDUHlKMlhMUG9wZW1JLU50UHVULWdKWExFYWZuZ1JvVnNfQW5HWUtZUzZoeVZKc18xSkVMWDJCbzBndkc4a2dBZFdwUm5PX2g2M0ZQNEVFUWN0WkpUWnJhYTB6VUZB?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "hiburan",
       "source": "browser-scrape"
@@ -391,47 +391,47 @@
     {
       "title": "Sule Bicara soal Reuni dengan Nunung-Azis Gagap",
       "link": "https://news.google.com/read/CBMijgFBVV95cUxQUGRHVU5RV3UyMnkzSzlKZTRueUFLNmNESWNmak9wcUQ2eHlYS3M5WTA1cVZHT0pKSmlURU1nbnF1QXRuYS1Vd2NoLU5ROTBTdFFST3psaWtOTWN6a1kxODh5aFd4dVhtMEc1dDhqaW9KSkJjdmQyalZ3NXJsbXhYbktSNzI1YlpKX0pyV0h30gGTAUFVX3lxTFBSS2hvSnRXdTF6YlRnOHNnMmxiRmx6emVGRkdhVmdrQ0hXZmNUUzNSTl9PMkU3VGNNcEVWTTM0QkZBRnkxZmNEOEJBLXNmSTRpOFdEemFSTFI4ZnZKS0J4OHBpWnRaQmpZVmJucEdfMDI0T3AwNkd6UElWRmVuTWlLN0VFMmNzS0xfWGxCRnRUUGw0RQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T05:08:09.300Z",
-      "pubDateText": "9 jam lalu",
-      "category": "hiburan",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Bisakah J-36 Gj-11 Satelit Mengalahkan F-47 FQ-44 di Perairan Filipina Halaman all",
-      "link": "https://news.google.com/read/CBMi1wFBVV95cUxOWWN1MzAyd3JubnhOQW5zY1B0VXR5a0NzMTJtcFFxZ3ZpY09kdGg2N1Atd25qQUdHZWRiVW9xdUlhZGJ3dVhrcTNVcE94MGFsQTZRZjh2TUFka0gwQUpLbkhTYVNjMFBOUVBjWVBVNEJqRlJkck1XaGxwRW41TmtsWXBPVGhfazkzWXh5UW9sa3Jua1QtNlRKbWVJcVFjd0Y1NWY4MmJ3UktKYXpBSXZTc1kza1NYZzZzbVdtQ2xYOTk2SWdDVVVsSDdtN3JhdjFqY2tuOFlVdw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T00:08:09.300Z",
-      "pubDateText": "14 jam lalu",
-      "category": "hiburan",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Jadwal Kualifikasi Piala Dunia 2030: Timnas Indonesia Mulai 30 September 2027",
-      "link": "https://news.google.com/read/CBMi0AFBVV95cUxPclJYUlNWWVc2STZqNDFYTnRiWlU2NmxCUHA5UnE4cFJrZUpzZHRoMUdLRU56dXhsQ2dFdDA3UTdaNC1WQ0dEajVjTkdwcVlnVHp3YU1YVzdPYmYwWW9UNlgzWWgwUTBWZ1ByUnBncHhWTTJzZmRJb2JRbml0NDN1ZGVHaGFwemlZZVlGTExzM0tyMktpbHlaclBjWFNRaWFlMUtuejJYVVlwTjhwRUhtREhoWjVPd3l4VFd2aUJZcndnN2ZZZVBLbEhZQXY3TkNk0gHWAUFVX3lxTE43enRNYjNDdGdvOUR5clRRanBReTFoVDJOQTBUenZjeTRVWDVqaGtsRzlVVVA2cW56WHVWSnV5T2JsdmIzZ1p2SU1TMkV4MnNQdmVUMUN2X0ItdTYwS0x3MFpxZzIwTXZxLXdhOWZScENYX0h0UTBhbWdMZWRmajZrZ0xTNDdBcmp4V1hxa1VRX2lkZ0t1TUFZTi1wUnRrTDZkOHNmeU4wYnoxS3ZJSkRlelBub1ZicnB4RzZGcXc5QVdNTTlZdVY1SFVBX2Fyc21WbXlTc0E?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T08:08:09.300Z",
-      "pubDateText": "6 jam lalu",
-      "category": "olahraga",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Siap Tempur di Maguwoharjo, Pratama Arhan Buka Suara soal Kritik Jelang Laga PSS Kontra Persija",
-      "link": "https://news.google.com/read/CBMiwAFBVV95cUxPNVlLOWIxakRCS3FJeERwNDBPXy1PQTQwSV9iSTBELUE0S3FyaXc1MmQ1eExPQWZIQ2xGV0RULXZCZ0piR3Y1NTkzZEdTUE95RkFZS1FtSld6TXh3eTlISG1KZ0Vqd2FyeGgwRENXVkQ4eTZYcENIWTVLQlIxUUpqSkJzdzBlTmcycVpqckNqOE1QS1JkdXhoRDl1LVNzRDIyWnl1M0JoaXBvQ2JhY180MjZEcVhORFRzUjduMHNtd0Y?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T04:08:09.300Z",
+      "pubDate": "2026-12-26T04:34:48.282Z",
       "pubDateText": "10 jam lalu",
+      "category": "hiburan",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "Jadwal Bola Hari Ini: Laga-laga Sengit Super League hingga Premier League",
+      "link": "https://news.google.com/read/CBMixgFBVV95cUxQemNqbTY3S0JJY0t5Y0NWMVJyeURNNHJ6S3NoRmtSeW1rcmJsVW9DYXROWXdwSHhhZFNTZklXc0VzYW5PWFdwVjNWa3ByNVlCNUI1ZjE3U0E0SS0zMEFuN1FJMEZLMzJZcXRuOWM0NFV1eC1VdHNYTTVsQUYwUTd4dVdsS0NIbS1BSzJJckk3RzgwaWxfdE4wMVhWM2RPNThuZ2pkOHNNeDVpeWlEdUZXOUgzYjA0VGxVMVIwdWFQYnA1UWVjdEHSAcsBQVVfeXFMUFNSM2E1RlJJMVVGbFZpOHRraTJGR00zYU1venhScGJMWXhHYThDMThoMWVsNVNFRDF2S0dpNjJSWFZzRHhnVG93cDh3XzNxeWsyTUNnbWo0MnNRQUIyd0VEdXhfMHF5LVBIc3VoenMtSlRYamRla3B0S1JXOTJJMFZBOGhCVWdtZG5lU0c3VGl2MlBBU1N5QkQ1XzJqeURGYW5TV0gxWDRvdEZDeVdzVzBUQVBoZmp5SUc3N2xZTURGbmpQcF9mUUgtRTg?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T03:34:48.282Z",
+      "pubDateText": "11 jam lalu",
       "category": "olahraga",
       "source": "browser-scrape"
     },
     {
       "title": "Hasil Super League: Dewa United dan Bali United Pesta Gol",
       "link": "https://news.google.com/read/CBMitgFBVV95cUxOVGpPR3hZeC1reDlVS1FUYl9PNVVwVnJLZ0hLdnRuMDludEZlNlZQbFpDN1FrNERlR29IZFpQU25SVVd4NUZnYnZwTDV0T21CbHNsRGo4ZklXdUNNTjNKT1IxUFc1OFZHM0lEMFJiUlA0SWVEY0p2TVhCVXZhM1dGV1lDRktaRklWLWxFRlhOcnZRbF9oRkdDN0ZZeDRjSm9qNjdWenI2MmhLN2pPTGtVS0FpanB1UdIBuwFBVV95cUxOdXMtUTJpa1JsOXBzVzAtMlZ1aVZqVG5DOFB6Z2tmNE0yTTlTTGJkdmh2TGluSncyWDdPblhkaFRBN3dYelluZ3JMOFRFOUJ6UWtZS3owXzlaRi1FbUhSN3dJZ21oQktyaVYyZXY4NUN4NWJIdzBTVzJGMGZYRTB6Y2xwUzl5blFmcmZ4MGFzUkwzdWdfM3ItRk5FSFFxOW5YbUhhazVuSFluTEx4bjlZdWJSR2UtTFZwMkRz?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T11:08:09.300Z",
-      "pubDateText": "3 jam lalu",
+      "pubDate": "2026-12-26T10:34:48.282Z",
+      "pubDateText": "4 jam lalu",
+      "category": "olahraga",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "AFC Rilis Jadwal Timnas Indonesia di Kualifikasi Piala Dunia 2030",
+      "link": "https://news.google.com/read/CBMiygFBVV95cUxQWllDU0xSYktNV3N0MzNTTU50T0ZWY3dRN3pQQkUwSi0zQTVPaWNfUGhCUWlxTkNXT0JNS0V4eGlRQmFGZnRmeWxObnJpQTByUEZUX2kxZmxWbkcybWVyYktDQXNNRlpVWUJoVk9PSXJNZ0ZEYnM2MFpTZEVIajJkOTFfaFoyYUQ3VUppbDh5eEgzM3hFamlaUWYyQ3VGZXZSQXVLVXVNdHBhT3RPS2FZeFRlTWx0VDVNekZTaDJUQjg5UHZnUUhaTG530gHPAUFVX3lxTE41LW1FZU03RzMweklEYm90MXFYbjhVR3BhQzhmRFU1c0xEVkMxUWxsQVlPSjRVeEI4X1MyRnVKOHQ4T0RaZTJ4RmFLbFI3cGxCc0ExRHZHalNVU1lhWTU1NjdnQ1h2NjZkdi1WUWwyZlRjZ3VLQmt3YWNuSnRNOGgwS2owdlZfbmN4YkIyNFVLWnpnbGFYRjdKajI3Z0NBWE8tVXRCTXk0TktUNDNpMmktbXRRLWpWb0p4dnlMRUpjWU5tVlNJajJ5V2YzNHN6MA?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T14:34:48.282Z",
+      "pubDateText": "",
+      "category": "olahraga",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "Marselino Masuk Rombongan Persija ke Sleman, STY Ungkap Alasannya",
+      "link": "https://news.google.com/read/CBMiwAFBVV95cUxNUzJ2MGhHZUJKV2h6ckdkWURicHJoM25vVEE5Xy1ua3NHcE9lWU4wbkhqdHBoTGFJREhhN0xNQU9jSzVwT3FacV9vYUxkX1J1ZFQ4RjNHa184d2VOU05xUkJFaGdrNXVydDhWQVNkTVA5MW1zNEtZMmRhZ1dGejM3Rl9aYWJyMmJEbjZWWXBoeGZydFhkMm01bXpSb1ZwZHNlZUpOMFZQTFFMUV9Hd25UcEQxSXFSRXc3MWYzSmR3N2_SAcYBQVVfeXFMTWE2cnp3SlgzeDExTnlLRWFOMjNqbDZGMWxiQ2lCSkJSN2l6WXlScHQzYVBqbEwybnJQSGJtY0Z6c0hiUC1oYVBObTJtVmpfSy1qRjhMOFVyWnJ1UXVZa25IYUZ5eWhVOFdoY0pJSG5tUkNYQnF0QnhuckpmSERod2JzWFBLSG5oaXk2UFY1S251ZnZMS1Rqb1Q4TlhEVzlYTXNpRFZOd2pFZkVXOThGRnhmM0JzRjJlVk0tcTRkYWwxRlNFRzF3?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T09:34:48.282Z",
+      "pubDateText": "5 jam lalu",
       "category": "olahraga",
       "source": "browser-scrape"
     },
     {
       "title": "MotoGP, Domenicali Ingin Marc Marquez Tetap di Ducati Setelah Pensiun: \"Kami Mencari Cara untuk Bekerja Sama\"",
       "link": "https://news.google.com/read/CBMi3wFBVV95cUxQdl9hY2dxOHhWbEU1OHZnQ2ZFS3ROUjRkYkViQ3RMX3ljNE9tSGE5YUh4NG5vWEVqSmladTdibmpfVEN0R0tVa2JlcF9YSjc3TnRnVTdCTC05LUJoSjdpWE41c1ZlNmMwcDZ6aWFjaUpYYnNVTkZhVGRRWk5IR3MzNjYxN1J3YURlQ1dlYV9wOUZVQjIwV2JrMzBJYzhvcnBRVzZuMWFlb0k1azR6UF84dHVfUU16dVBHVDZyNXpfMjNnM21RN2FzcWRLdktzVHVxdWRoX29JVkZqalprRmZn?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
+      "pubDate": "2026-12-24T14:34:48.282Z",
       "pubDateText": "2 hari lalu",
       "category": "olahraga",
       "source": "browser-scrape"
@@ -439,15 +439,15 @@
     {
       "title": "Jadwal Boxing Day Liga Inggris: Liverpool dan Man City Main Nanti Malam",
       "link": "https://news.google.com/read/CBMixgFBVV95cUxQa2RnZFFYb0pLNnZnNDJTSUZJUS1KTFpFUmhLRXBocUFpWWQ4S1lvWG1IUVNJTThsU1AxbUxsd2pSOV9iSUdCbE9PcTlnNHRDNjgxT2lZQXB3U1F3Z2tlcjNtNTJtUXhpSTNPLVNGaTJ6bGtIU09BcEc5ZG55Z05PaXY1REtsNmMxc2RpSEZUdnhLbk52akh1elJXd0RGZVZmZmM2SjcwTTRlREVzOW11NkVhT1dKUVFRRm8yNV81QUd2eTk4VkHSAcsBQVVfeXFMTTUzdmRhYkNXTjVjVndFVTZrc2tqOEE0TlB5ektOSmF0RlZCUFJpRFNvX1NGS2VjZkI2UFRGMVpXajlwTW9VeWpaXzlLWWhkWjgySTUtVnlPcXk4b2tsUDNPcEhGeUcyMk41SDZfVXhIQWtoYm9PQ1ZrOVVSUGItcjdFLTF6QlEwMDRwd0VqcUVSTlZyT2F0YWs5bW0zMFdEZlFmcVRBMFhzMGsyUHFWSUhicnVCY2duQzVCRzRIcXVjdm9MTi1hMDgyQUE?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T02:08:09.300Z",
+      "pubDate": "2026-12-26T02:34:48.282Z",
       "pubDateText": "12 jam lalu",
       "category": "olahraga",
       "source": "browser-scrape"
     },
     {
-      "title": "Banderol Bernasconi Ketinggian bagi Juventus, Atalanta Patok hingga 25 Juta Euro",
-      "link": "https://news.google.com/read/CBMirAFBVV95cUxOdnJsNzEtYy0zMUM1NGx0eWEza01mdEZ4TmNvN2FWdURRMjhOUGRBT2oyWUNXMUJUR3pDUnNIVXFxV29XV2NmVXBSeHAtNHY4N0djYVRoeGhsTzZmVVdIZDBVNnpCVEszSVg0ZE9PYVZQTHd0UHJ0UmkzTmtRX1htOF9Qdi1MdzVmcl9uYUlVWWk4Wm1UbFptd002Z2gyQUsteFdTZkt4clhFZFZj?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "title": "Pedrosa Ungkap Gaya Balap 'Terbalik' Marc Marquez",
+      "link": "https://news.google.com/read/CBMikwFBVV95cUxOeFROMXBjck5SMVd3aG9MR0NuX1pwT184T2ptVzFZcEEyLUZDRHRHOUxndm9EeC1tSjlDSWJudXN4bnhTQnBPVVhZUlo5OEZMdEc3bWVDMmRNeGNoQVl4NlFjTmJ4QXc3d056QVhoVjg2cU1KV2lWSUcxVkFIMzE5T3c3Y09rQTd2SDVoQnN5bWdPcXfSAZgBQVVfeXFMTVBDVG91RkdPVk1BSVpLWGlNUjNoeGxiTERaaE9KZFJYTTNkWFlXU25iRVEtTFE4OGFTLXRuelFtYjd4dXBoSDJoU1pqeDJOd1hNYkFsZVFzSFdHS1VkT1pPX2hxOXZLTWxXX3FrMGViUkM3VVRZeFM0MWZVcjY1QUxwOWJjcTVDdm9USEc3Ymc5Nnh2TDdRajU?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "olahraga",
       "source": "browser-scrape"
@@ -455,7 +455,7 @@
     {
       "title": "Alasan Persib Larang Kehadiran Suporter PSIM di Stadion GBLA",
       "link": "https://news.google.com/read/CBMiugFBVV95cUxQYkhCSTNNenB2VDIxLUZKaDJKM2pKbE5ONHFMNktDQjMydE02aEJvVzlWaEFwMnFQcXBYVElWeEFXczNQZy13ejdZcHpNT2haOTc4UHV5X2xhVk9pWTZHT3gyYjNOTG85bmJCbWNNYzBZYjVNS0JRcmdMbkZoYkVXN3M5V0ZVTUxWRHdXWHN0QlB4S1NDcFhJVGd3S0dnRHJzTmp4S09FbG5ieG82dHlzRjNNWXhIazV6bXc?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "olahraga",
       "source": "browser-scrape"
@@ -463,39 +463,39 @@
     {
       "title": "Mauricio Pochettino nilai mantan bek Liverpool sebagai solusi ideal pada Januari bagi Manchester United yang sedang kesulitan",
       "link": "https://news.google.com/read/CBMihwJBVV95cUxPLXd2SlFJLXFSZGk3MkRnRWtueDk5TzBPSlllaVdDdHFLQlo3bUU1dlUxLXF6Q2FGWHBvbXlncnUxUlJiNmQycGhsV0dUeXd5eWN0Wk1saG80bGdxNHo5SFBsM0lqR1ZnVk5iYmNLcS1yV2NDVG83V2NFd1l4RGN0SWc0dTFlUTFVcHZzZkpJZUdKdS1UUTUxVTBVV0c4Z1lOR3gyVUtiaV8ySURMRjVPNzJhXzRERlhVa3RYRFczMk82b3JQLTVRWU55MEg4Ulhhc1FMenAtTkhSLWFKUWRXYjFINDRBZjQ2Z0V5cUtubDdjcFd3cnpFeEJYeFBUTDg2VjI2VnVPYw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T11:08:09.300Z",
-      "pubDateText": "3 jam lalu",
+      "pubDate": "2026-12-26T10:34:48.282Z",
+      "pubDateText": "4 jam lalu",
       "category": "olahraga",
       "source": "browser-scrape"
     },
     {
       "title": "Debut Mauricio Souza di Arema Berakhir Pahit, Dibantai Borneo 0-4",
       "link": "https://news.google.com/read/CBMiwAFBVV95cUxPY282TDNvQndrbEp5RE0yMFJrOFBQdmVyamZjWWp6azhjZmxDaktfTTJ5QVc4UFh4VW0xNUhoVGJYYUw3Y2Jsb253ZmNTSEpHSi1xOE0xWlp6eVc1MUZ2cEg2aXdoZVpiQm1vWTcxeW1BVktCV21ybjJYTEVNN1VRR1l0YUZ5RmhoaXNKTHdTRTkwTzdvRV9WdFNnQ1ZsdGFJTl9lVGVhU3pDdVZiQm5wTE1IZUdJRjRSQWx4cHRGYmLSAcYBQVVfeXFMT1JIVlJLSnNEcFViN1pQMTQ4ek0wYXIxZW4xM3NtQ0ZoOVpjRU4tcmM5LXAwVW80U1V3NmZsUFZ2YUFnemY1b3hfZHJpM0o2T2xEcVA4b054YTE0LWhZdnM4WEdXenIxOE9yOUhFX1RJSnRDUlhUeTF2RnFDX2RmYm1aWUk1bHV1OGxIVGlNUk5tdjZteTJ4SlBrZWVLd0dmMTUzejFTbDVhRmk2UTVId0dRaHFpOXNwTW9jbERTUGtMR2FId0hR?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
-      "category": "olahraga",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Liga Europa 2026/2027: Juventus Menggila, Aston Villa Cetak Sejarah",
-      "link": "https://news.google.com/read/CBMigAFBVV95cUxPeWRGRnUwVnFoMDBRN1FBMXUxeXN1X08xRmdNWEk3SVhWbTlrMldiZE5RUTBxaXlUMGRKOFAybVpFUzVxSE1STXhqYU9WV1I0aGdMTWZ6U1B4Z0s4YzRJd01jcGJhTk43M1JoNHB3WkR2QWdHbVpaUVJ1bWgwaFZNdQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T03:08:09.300Z",
-      "pubDateText": "11 jam lalu",
       "category": "olahraga",
       "source": "browser-scrape"
     },
     {
       "title": "NASA Ungkap Kluster Bintang Berbentuk Pohon Natal",
       "link": "https://news.google.com/read/CBMiY0FVX3lxTE1nMFhzcVBPQ2tPemZSWk5WQ3g4SW1heFE2LVp5TU44OUVqeUJXeF9EMmNNU1VFTDFuYnBfaUJid1oybFRJYjJDeG5CcU9JbHRUUjViSVpZVzVxeERJeTNtSFhuWQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
+      "category": "sains",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "Natal di Luar Angkasa, Kehangatan di Tengah Sunyinya Semesta",
+      "link": "https://news.google.com/read/CBMimwFBVV95cUxQNFBuZnRoNk5ETTJmUko5WExtckhSQnQzQldITGFRbmRaMFV6N0M0Nkg1bXlBZkhUQmlKVVRjczdCQk1QVWNFU1dhVzMwUEtsRXVMVjl4VjdPQXdpdlM1UjZ0YnR3c0E1SG9NaDdfVFNoS0pkZWY5enBIdEhqekppWDRTamRZOXltY1JGMzBsSUxEbjJkczVZdndydw?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-24T14:34:48.282Z",
+      "pubDateText": "2 hari lalu",
       "category": "sains",
       "source": "browser-scrape"
     },
     {
       "title": "10 Penemuan Dinosaurus Sepanjang 2026, Ada Ayam Neraka dan Raksasa 27 Ton",
       "link": "https://news.google.com/read/CBMixAFBVV95cUxQWkd2czRMaFhSb0J5T1JwVDgtdml1NS0yblRfUzFVZ19UYjlDbm5CWlhyNjB4RGV0OVhpN3RrVWtwZ1JVN0RWNWFuNXFNUktOcGZSX2IxMlhHRDA5UkhhSVVSTENtam81TXpUX0xOMnBJWDN2TGFXWHV3ZDZrLWdqTzQ5ZzYyVjdLNnJjbmFNTThWdmZfM3phaFkzdHNHTWxVWjlxZVBLVnU5Ml9PODBqTHZfUG5XM2ZVdm11anFhdUxaLU5X0gHEAUFVX3lxTE9WWjd2OGJCSlRMalk3OVZEcEg1N2hzS1RMMDZ1bkxiZHhQWXFnYXBpYjZEX2RaSGdHaG5zMWhpdWNPYkpaWFo0bEZaMHFiMElfaHQzWVZrcWZIVEItZXZPY1MtOXotbzhQbE5CZU81WEdndEI4VHBPR0dyYnV1N1R0T2lKdVRudnh6dDdlWXc4a01ZdVZGaHp0dEFHck5zZU1oNnlRczk3ZDFuX3RVYkFjN1JXT2JSSklBSUd4X3RiU2lXaFI?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "sains",
       "source": "browser-scrape"
@@ -503,7 +503,7 @@
     {
       "title": "Foto Bumi Terbit 1968 Ternyata Tidak Terjadwal, Sempat Disahut Komandan \"Jangan Dipotret\"",
       "link": "https://news.google.com/read/CBMizgFBVV95cUxOc3NweGkzb3dqRWVRdXdRRndRbjZ6Mm9nN1hyMHlCNmdfdkJUZU9YaURrTWxqYkdkQ19SWWRRdXE1dndMamdHTDJ2VGFmWmVTSFloZGtURXR0b1JXQ0E5T0FOblZDZzVBVGdKX1FmVnhQWHFRd0FjWVl0VTNRUF9sQXBTQ05oZE9WX3l3MkpIRzRrenFwX1lhcXFVMWx3MkpZNjllalk5ZFdMcC1abmRpZW5henZtWVhZS3NLMjYxdTl4azJhUUlIcUdsUGtDZw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "sains",
       "source": "browser-scrape"
@@ -511,7 +511,7 @@
     {
       "title": "Astronom Temukan Sepasang Lubang Hitam Supermasif di Semesta Awal",
       "link": "https://news.google.com/read/CBMiyAFBVV95cUxOVWtMUjZ5aEQtMmFjYjdzajl5ZDlrSGlFUTlQekZMZHZDN0RuQkY2MUFMdUdsbHpQcEQxbkEtT2tzREgtd1ZYdEEzNERWbDFjQ1NSWUdDUDlCMDN5UmhPR0d3NlE3dVFXTGNrQTFIQTRMVlUxNmNDc1RRTGlFbTRmdUhMUXZETXRnTkc2eXVSQnF2N0ZyVGlUVlYzNDhON01JeU13cnVzUnRjbGN3aUJLSVItdWU3bnVTN2p2dzl2cVpuV09kRGFnTtIBzgFBVV95cUxPZjc4RDJRSlQzMnZzc1VId3NMQUM1RlF2WEpDOENxZmZHbW9aLUhJWG9nUHVKQWRtcEhfWktZeEdZQjd4aDR4Wmg2M3k0dGozelJnZUR1d0R4YnNIRlpnVUhlZ2ZYV3lSUVpfeWN6bVJFeERKcGgyVl9hZHE1ZFh0UUFiOHNhZnBVVGZncFU1NDN6UDFMUWZpb01MQ09IcUZtMnZ0MmJVUnY4anVwMjdCN1RzNnNpamRjRnZINmxCSDJVaW1aQnE0UGQyTVZQdw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T14:08:09.300Z",
+      "pubDate": "2026-12-26T14:34:48.282Z",
       "pubDateText": "",
       "category": "sains",
       "source": "browser-scrape"
@@ -519,7 +519,7 @@
     {
       "title": "Curiosity Pecahkan Rekor Misi Terlama di Planet Mars",
       "link": "https://news.google.com/read/CBMimAFBVV95cUxPc0owX3JST3hkczgzUFV2TFduTkNLTFRWYnN1bEU3cldmcVQ2Z0Y3c3BfOXlhcWFpQmFOcFVuYUpQR3ZZS2Jxdm4xS0lNdVRGQm5DS2lWMkVVVWZzdUp4aUpJQWttOEs1UE5CY1IyLXhSd1RUa3I4ZVRBYXotSUN5SXV6YUtlUEhNOF9xSGtta1pFZWE2OXh5QQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
+      "pubDate": "2026-12-24T14:34:48.282Z",
       "pubDateText": "2 hari lalu",
       "category": "sains",
       "source": "browser-scrape"
@@ -527,7 +527,7 @@
     {
       "title": "Limbah Tanaman Pangan Berpotensi Jadi Material Bangunan di Bulan dan Mars",
       "link": "https://news.google.com/read/CBMimAFBVV95cUxNOGZKREV0ckxkVzM3RE14T3pILXlIOG9OXzFrOWprNlZWYllxRk5zbG5UMV9jME5zWTUyRHdoeE1Ba3prOW45WVJVSTR2Vlg5eTR1NFloUTZMMTlzRHQ5dWhwUC1HdGlycy1rUDhvWG1DY2xKUGlmNEFyWDY1emZIVklOb1ZBeFlGNlptQXVYTFRKY3dYYUdROA?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
+      "pubDate": "2026-12-24T14:34:48.282Z",
       "pubDateText": "2 hari lalu",
       "category": "sains",
       "source": "browser-scrape"
@@ -535,7 +535,7 @@
     {
       "title": "Teleskop Angkasa NASA Rilis Citra Pertama, Ungkap Jutaan Bintang dan Galaksi Jauh",
       "link": "https://news.google.com/read/CBMipAFBVV95cUxQVVdiUVF2UThOVi0wajZacjFHYmhkZlUtNlNmSTNtYUlYaGhlcUdzQzF1SmtGRnBmbHN3NHlRdTFjZGd1ZkY4aklfTm42MUgtWTFQZGh3akFyd1RCSTNSQmtIY096ZXVMVDhzeThCUks4ZVZFSWxzUXM0WGRrNENzZ2Zwd3ZNYk4xYml4YkR4cVg4WS1KbU1vekxuZWJJSTlyOTVPXw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
+      "pubDate": "2026-12-24T14:34:48.282Z",
       "pubDateText": "2 hari lalu",
       "category": "sains",
       "source": "browser-scrape"
@@ -543,7 +543,7 @@
     {
       "title": "Benarkah Gigitan Piranha Purba Lebih Kuat dari T. Rex? Ini Fakta Megapiranha",
       "link": "https://news.google.com/read/CBMioAFBVV95cUxPYkVRQ3kzRF9OVGVuX2hfZGxleE1YTENFOXk4WUo3NXM2b0ZEaXNVdUF0ZC1Qang0dHVhVXRpT1huVDlkVnBTQUlJUnc5SkFQU1h0djl3bGhyUmFJU29tUGczTzNVci1lazZtMkxGVmtzSHNPZEl2TWxJTlV2VC1rSGUxd3ZKTF96bXYwbEtwSmNqNnhmWUJKcVZnRFZqTm00?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-22T14:08:09.300Z",
+      "pubDate": "2026-12-22T14:34:48.282Z",
       "pubDateText": "4 hari lalu",
       "category": "sains",
       "source": "browser-scrape"
@@ -551,23 +551,15 @@
     {
       "title": "Hidup dengan Berat Hanya 1,5 Gram, Celurut Ini Harus Makan Nyaris Tanpa Henti",
       "link": "https://news.google.com/read/CBMirwFBVV95cUxQV1k1aUpyUUQ2bnBlVDVTemIyUzFtWUdVS3lLN1VvV3VoRF8zLW5EdlNYeV9nQlNUOVlHMjloM2NVNFBKWVJKWkMwNmt5NnhOOFhlWXJqbDY3bGlrXzl2X1ZjSXJ6R1c3NV9CekdlUXN1OFBNZDVkWmlGT2RaWlIzRUNDZnFiYUpsaGR5dTVFYU5SVE1vRkR0QWF5cFNFTzNCbEJuTG9lcWM1WjQ4Z3lv?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T01:08:09.300Z",
-      "pubDateText": "13 jam lalu",
-      "category": "sains",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Penemuan bintang purba yang mungkin 100 kali lebih masif daripada Matahari.",
-      "link": "https://news.google.com/read/CBMimwFBVV95cUxQTUpqWjd2cVNLSVdHLUNQeDl4OEdIdy0zSmd3Ml9xOS1yaWRkdDZSTzhOanFDOVc5aDlyc0VXbDFCaGdSUzBiR1JBb1lCNEs5eUV0Rmtnam5pbGF6c1RuOTV2VU9pMU1TY1R2U2hMUmMyN29leXVnN1oxV1YyVjJxWW82QlU3N2pUOFFEYmNiWVByQWk3a1NQckVFMA?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-24T14:08:09.300Z",
-      "pubDateText": "2 hari lalu",
+      "pubDate": "2026-12-26T00:34:48.282Z",
+      "pubDateText": "14 jam lalu",
       "category": "sains",
       "source": "browser-scrape"
     },
     {
       "title": "Mendeteksi Risiko Diabetes dari Layar Gawai: Terobosan 'DiAnalyze' Berbasis Kecerdasan Buatan",
       "link": "https://news.google.com/read/CBMi0gFBVV95cUxPNWk4aHFoUFdrYnRwYmY0OUhsaWotV1VqblBMNEh5U2xmSFRGRWExS1V5NEk4dWttZl9fVExNSjVsMXlYTVE2WFljNC1VZUtCRmdBY1M2V2FrcUFsTjRwMk1DbFFXcHFfRTU3bzdTMFhPN2FrdThHRDNRRy1zTDFaTHJjQVMza3hkR3hMRkxwckdEX0dQZUVfYl8wTVpKSVRTMTN4UThqM3hYUndadkVCXzl5TXB6Smt1Y1ZUM1BORG1MZ0MxU21ENmlLRExWSk4yTXc?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T08:08:09.300Z",
+      "pubDate": "2026-12-26T08:34:48.282Z",
       "pubDateText": "6 jam lalu",
       "category": "kesehatan",
       "source": "browser-scrape"
@@ -575,7 +567,7 @@
     {
       "title": "Kenali Penyakit “Pencuri Penglihatan” alias Glaukoma",
       "link": "https://news.google.com/read/CBMinAFBVV95cUxOd0d1ZGE2aHAtcFVmWHM4eGUxUnFDXzNsTnE5MFpUcV9BWEhsYi0teFdxUVhYSjVfT0dpYUQ4MGF6SDFnc1hDTmQxNjYwbEFDeWV2dDV2bFpxU29pa0VzY2xlT01tYUxudkZWWlZXOFl1UGE1VGNibWNyMHBKNmlRV1ZCVzk2WVVKMUc0NHctYjgtekQ2RHdibUVXa3o?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T13:08:09.300Z",
+      "pubDate": "2026-12-26T13:34:48.282Z",
       "pubDateText": "1 jam lalu",
       "category": "kesehatan",
       "source": "browser-scrape"
@@ -583,7 +575,7 @@
     {
       "title": "DPRD Palangka Raya Minta Pencegahan DBD Diperkuat, Jangan Tunggu Kasus Meningkat",
       "link": "https://news.google.com/read/CBMivgFBVV95cUxOZlI3Q0ZVeEJBdXRZM2FHcDdtMVNpU05qekR6NGtTUFBsVXJlWUhvV1JYQlF0V2xTWllQa3NDTzhVMENtUkJTSFBZbEY0cUtjS3JtX25hWldsRmhSUWxiMGRBU3prOUkzdTZFdVFhME52S0drZHJfTjBlRHZrUGNVdmpObllyNXhCTHM5dm43aE1McUx4MTZPVXp2NHZ6OEgtOHp0M2FsQm9UUDdnUkN2em9idTFSYXZGclhNU1pR?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T13:08:09.300Z",
+      "pubDate": "2026-12-26T13:34:48.282Z",
       "pubDateText": "1 jam lalu",
       "category": "kesehatan",
       "source": "browser-scrape"
@@ -591,7 +583,7 @@
     {
       "title": "Jangan Hentikan ASI Saat Bayi Mulai MPASI, Ini Pesan dari Konselor",
       "link": "https://news.google.com/read/CBMiswFBVV95cUxOY1pzMURLaTBodlF2eklZbkVHT3BteVZNOUUxN3Jram52cGNNS09WbjJnMWJ5T0gzT0lHcGJ4VDh0NVBERGRnc3RpYXJQRGZIX1pTbHJxNXBOWlZQXzRaTGE0Ql8tQ2ZvaEFnR1lxZWdKS2U2a3VqbXJMdkRicWxTR256QnRUMkd4SVJtSzR0Sjc1anpRRVhYcElzMVAwamZjeHRVTzJXM0pFQWEwdDJzSDhzWQ?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T13:08:09.300Z",
+      "pubDate": "2026-12-26T13:34:48.282Z",
       "pubDateText": "1 jam lalu",
       "category": "kesehatan",
       "source": "browser-scrape"
@@ -599,39 +591,31 @@
     {
       "title": "Usia di Atas 30 Tahun Disarankan Rutin Cek Kesehatan, Ini Pemeriksaan yang Perlu Diperhatikan",
       "link": "https://news.google.com/read/CBMizgFBVV95cUxQNEZ4cGZ4aS1NNS0tNWtYRzNFTWMxay0xWHRTUDlvTzVkZnRQdVVmYmtTUU5aMDBKcDAzVmc4a09tNlFtNS0wZGpwbXFPZ0gxM1IzaEc3LVVMWTMwV3diUlFMV285eERkQS1oOFJ1eXBLX2dmMjRVQU0tU1FpZHlXR0VmcTFTQ0Jtd25XcTNoYVI3QWVSWHhCSHY2LXFqVkUzWUZidVRSbjNTQWFXZXB2YS1UakJwVUM4ZU5ZcUNaRWhzd3MyN3dIWE4xZ1ZZdw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T03:08:09.300Z",
-      "pubDateText": "11 jam lalu",
+      "pubDate": "2026-12-26T02:34:48.282Z",
+      "pubDateText": "12 jam lalu",
       "category": "kesehatan",
       "source": "browser-scrape"
     },
     {
       "title": "Chikungunya di Pontianak: Gejala hingga Swamedikasi",
       "link": "https://news.google.com/read/CBMiqgFBVV95cUxQVlFBbmRxTnFZdmtvQ0FENUJLWnZEUmg5Xzh1MTBkQkRHZFcxZFJ2OGdIaGRQZmFYNlpsNVItRTNMY0VFUmdBeFFtR3NyQmpuY3Y4YVpZMENhWkxNTEo0dTNMRW81ZFpTX3lOWmVtRUFTdkhMQjZ3SjFPYTk5S28zMWR5MllsN2VRSXlTUjFYWTVXMlpyX1pJYjdkVUVuc2hfRFBLTE5SWVhZdw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T03:08:09.300Z",
+      "pubDate": "2026-12-26T03:34:48.282Z",
       "pubDateText": "11 jam lalu",
-      "category": "kesehatan",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "Kolesterol tinggi tak selalu disebabkan pola hidup tak sehat",
-      "link": "https://news.google.com/read/CBMipAFBVV95cUxNcTlmXzJ0OWdhb3FDVmZnbVQ4aktsd2RjckdyWHNjTWNYNGpZQWUzU1RHTXc5UzdkbG5FZFRhSEJfX2tVeG9vNjFmRFBKV3NobGM3M2NSdGdhVFZxMzk2TnNmRUZOZlJReFN2dHpyZ2hfLVBwbnVlMW5XZ1JYQ0hFS1ZKWWYtbTZweUZXQ0JjT0ZGSDJHbURJbDFESGZ3Y0NaRmZvatIBpwFBVV95cUxNVnVUbU5xLVVLdHZiUEl4Zkg4VWEwajE5SkxCallFekFmZEpOcmNhR1NpalQzaVZuZzQ3OFlfa0lYUnZBeTNOSlA0VDhSZU1XZXExcVdvZ0ZuVk9JMU0yQkZBbmFWeW1uVlNrUnJlTXZ3eEhxLWJUc1ZIT3RDc0RVLU93Q0lSTGZJS3NpeUpKQTNFZzJ1MjNMcHoxSWhaY0wzTU5SYjI4Yw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T04:08:09.300Z",
-      "pubDateText": "10 jam lalu",
       "category": "kesehatan",
       "source": "browser-scrape"
     },
     {
       "title": "Langkah-langkah proaktif untuk mencegah penyakit pada anak-anak selama perubahan musim.",
       "link": "https://news.google.com/read/CBMidEFVX3lxTFBIcVNjUmhUU2xZUTlpVUVnZkluXzVHYUxTSGl3Ymgyb1BtM1VMWUI4dm5nbHl4TkI3RUZXTWtVZzZOZVNjRG9GU3ZEVURfZnNBMThaWk5fVGh3bnFhb1ZEbER4X0NGa3VldHNSbHV6VEw0WG55?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T05:08:09.300Z",
-      "pubDateText": "9 jam lalu",
+      "pubDate": "2026-12-26T04:34:48.282Z",
+      "pubDateText": "10 jam lalu",
       "category": "kesehatan",
       "source": "browser-scrape"
     },
     {
       "title": "Peringati Hari AIDS Sedunia 2026, Bupati Maesyal Ajak Masyarakat Hapus Diskriminasi terhadap ODHA",
       "link": "https://news.google.com/read/CBMi0wFBVV95cUxNaVNZWHVnbnBtVklJNGk5dS1NbGZyTUlocDdXV1lrXzhreUc0T3puZEQ4dElvQkV5Q3FTZWgzMlkxV0paU2o5dWxrcFNFX0FtVGV0Nk5UdmNMUUNHMUMyeHZxMTNMSFQtQkVXRks2ZjNZRGdYZkhZYkN2a1otcmcwZUFFakJQX29GdzhoVnVyRWk0RTFHSG1ZV2NlZ3R1Ui1fQUZGNlAxbTBCWHhxS0gtVHExY2lNaXZTamVDeEpNRkloTFl5ZkRwRU04cnZjZVd3TG9F?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-23T14:08:09.300Z",
+      "pubDate": "2026-12-23T14:34:48.282Z",
       "pubDateText": "3 hari lalu",
       "category": "kesehatan",
       "source": "browser-scrape"
@@ -639,8 +623,16 @@
     {
       "title": "Semaglutide Bisa Kurang Efektif jika Penggunaannya Putus-Sambung",
       "link": "https://news.google.com/read/CBMivAFBVV95cUxQb0VsZ2pLODBDMW85dzRaSzRYV1FtbHhRMVd1bXV0Z2lQTmZELVBuZUpyaWJudXBTdXlPNFZnV0wtQWQ3dklfdXRDanhPYUdwTW5vZ25FbFlSWk5wV1VTVlV4dTRSMERnYkRJNVRJZURha05IcmszbXU2cjNoX0dpMWNpNmo1RUF2X0twYWZMS1RYTWVRSnRMNU1LVUVkRXVDLTZPSkFpQzB1NHBLLUhoanptXzg2ZUt2ZFNwedIBwgFBVV95cUxORTM4Z1hzTmprR01qVW1SUVZnTXVGclNob2RWMkprM0l0SW9wS0FrY2pPNDVpb0gxeTJTOTc0d01qS09uRUdlOWp0RzdPT1l3U0FOd1UzbUN2Y1BwM1ZOY2gtVDNOT0tJQ2RKbWJ1aE1rYXJhVHFNQlI2X0Zpa01XOURYbXpQQVBnSVZrVWlSQXJJUkpFRmMxZS1rT3Y2Wmg1R0dXeWhLdjF3NENCbHVtVFQ0bU1Ba2loWnJnT0RFT3drdw?hl=id&gl=ID&ceid=ID%3Aid",
-      "pubDate": "2026-12-26T10:08:09.300Z",
-      "pubDateText": "4 jam lalu",
+      "pubDate": "2026-12-26T09:34:48.282Z",
+      "pubDateText": "5 jam lalu",
+      "category": "kesehatan",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "Sumsel Waspadai Lonjakan Kasus DBD, Terlambat Ditangani Picu Kematian",
+      "link": "https://news.google.com/read/CBMiuAFBVV95cUxOb1ZsQkFLZ0hJUDROWERWMnNkemJaSXBwX0lYNUdHcGdGTmpfUjNOQnhoVXJNSmVMa2dwZnd4RW5wNXVDMFpNZExFX2UzYlRkX09mZW84Wjc2WXhtZmE2cnpxWTZSLWt3UVlMNmIwRUY0SnN1cFVFZ1ZCcnpNdmJWWXNUMkJycWFheXZqNE1BTWNNaVF4WDk4eXJWc0pheDlHVU01aWZuMnVSUTczWm1PQzN6UEVldFhw0gG-AUFVX3lxTE9wRnV5a2dERzA3eldWeV9vaVhTVExJRTNhV3lEbDgxZUY5TzgzTEdENGREMVBSWHFwZVJ4QWxtQTdSSHE3Y2oyV3hCTkp4TDZ2aXVJMk9ZYmRPclJkeUU1allpbVhXY1JudDhkZDVMQ0R6VWNjN09QYnd4WnRWU09GcmpMeERDdV9ZMVBMY0hSMEdtWXNMS3MwZEF1LV9XbmpfZ1I0Vjk4eFotb1NicU5EUS0wQTJyMFAwSDdvc3c?hl=id&gl=ID&ceid=ID%3Aid",
+      "pubDate": "2026-12-26T04:34:48.282Z",
+      "pubDateText": "10 jam lalu",
       "category": "kesehatan",
       "source": "browser-scrape"
     }
