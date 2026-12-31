@@ -1,83 +1,75 @@
 {
   "source": "google-trends-id",
-  "lastUpdated": "2026-12-31T11:08:35.984Z",
+  "lastUpdated": "2026-12-31T11:35:10.264Z",
   "items": [
     {
       "title": "malam tahun baru",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "200K+",
+      "started": "19 hours ago",
+      "source": "browser-scrape"
+    },
+    {
+      "title": "new year's eve",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-12-31T11:35:10.264Z",
+      "approxTraffic": "100K+",
       "started": "18 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "man utd vs sunderland",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "500K+",
       "started": "18 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "new year's eve",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
-      "approxTraffic": "100K+",
-      "started": "17 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "gempa hari ini",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "500K+",
-      "started": "8 hours ago",
+      "started": "9 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "fulham vs arsenal",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "50K+",
       "started": "23 hours ago",
-      "source": "browser-scrape"
-    },
-    {
-      "title": "ipswich vs chelsea",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
-      "approxTraffic": "100K+",
-      "started": "18 hours ago",
       "source": "browser-scrape"
     },
     {
       "title": "klasemen aston villa vs liverpool",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "50K+",
       "started": "13 hours ago",
       "source": "browser-scrape"
     },
     {
+      "title": "ipswich vs chelsea",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-12-31T11:35:10.264Z",
+      "approxTraffic": "100K+",
+      "started": "18 hours ago",
+      "source": "browser-scrape"
+    },
+    {
       "title": "thareq kemal habibie",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "20K+",
       "started": "6 hours ago",
       "source": "browser-scrape"
     },
     {
-      "title": "newcastle vs nottingham forest",
-      "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
-      "approxTraffic": "20K+",
-      "started": "23 hours ago",
-      "source": "browser-scrape"
-    },
-    {
       "title": "doa akhir tahun",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "5K+",
       "started": "13 hours ago",
       "source": "browser-scrape"
@@ -85,7 +77,7 @@
     {
       "title": "diego simeone",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "10K+",
       "started": "19 hours ago",
       "source": "browser-scrape"
@@ -93,7 +85,7 @@
     {
       "title": "crystal palace vs bournemouth",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "10K+",
       "started": "23 hours ago",
       "source": "browser-scrape"
@@ -101,25 +93,33 @@
     {
       "title": "manchester united f.c. vs sunderland a.f.c. standings",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "10K+",
       "started": "13 hours ago",
       "source": "browser-scrape"
     },
     {
+      "title": "ucapan selamat tahun baru 2027",
+      "link": "https://trends.google.com/trending/rss?geo=ID",
+      "pubDate": "2026-12-31T11:35:10.264Z",
+      "approxTraffic": "5K+",
+      "started": "10 hours ago",
+      "source": "browser-scrape"
+    },
+    {
       "title": "harga bbm pertalite naik",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
+      "pubDate": "2026-12-31T11:35:10.264Z",
       "approxTraffic": "5K+",
       "started": "19 hours ago",
       "source": "browser-scrape"
     },
     {
-      "title": "coventry city vs brentford",
+      "title": "happy new year",
       "link": "https://trends.google.com/trending/rss?geo=ID",
-      "pubDate": "2026-12-31T11:08:35.984Z",
-      "approxTraffic": "10K+",
-      "started": "23 hours ago",
+      "pubDate": "2026-12-31T11:35:10.264Z",
+      "approxTraffic": "2K+",
+      "started": "10 hours ago",
       "source": "browser-scrape"
     }
   ]
